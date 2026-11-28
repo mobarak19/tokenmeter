@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-11-28",
+  "id": "nvidia/nemotron-3.5-super-vl",
+  "name": "Nemotron 3.5 Super VL",
+  "type": "price",
+  "field": "output",
+  "from": 0.47,
+  "to": 0.45
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.0507,
+  "to": 0.051
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "output",
+  "from": 0.2028,
+  "to": 0.567
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.001014,
+  "to": 0.018
+ },
+ {
+  "date": "2026-11-28",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "input",
+  "from": 0.07,
+  "to": 0.05
+ },
+ {
+  "date": "2026-11-28",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.04,
+  "to": 0.01
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "output",
+  "from": 0.3,
+  "to": 0.27
+ },
+ {
+  "date": "2026-11-28",
+  "id": "z-ai/glm-5.2",
+  "name": "GLM 5.2",
+  "type": "price",
+  "field": "input",
+  "from": 0.62,
+  "to": 0.007
+ },
+ {
+  "date": "2026-11-28",
+  "id": "z-ai/glm-5.2",
+  "name": "GLM 5.2",
+  "type": "price",
+  "field": "output",
+  "from": 2.42,
+  "to": 6.8
+ },
+ {
+  "date": "2026-11-28",
+  "id": "z-ai/glm-5.2",
+  "name": "GLM 5.2",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.14,
+  "to": 0.006
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.75557,
+  "to": 0.89
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "output",
+  "from": 1.5007,
+  "to": 1.5069
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.21,
+  "to": 0.2
+ },
+ {
+  "date": "2026-11-28",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.09,
+  "to": 0.0675
+ },
+ {
+  "date": "2026-11-28",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.3,
+  "to": 0.225
+ },
+ {
+  "date": "2026-11-28",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.05,
+  "to": 0.0375
+ },
+ {
+  "date": "2026-11-28",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "input",
+  "from": 0.1,
+  "to": 0.085
+ },
+ {
+  "date": "2026-11-28",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "output",
+  "from": 0.25,
+  "to": 0.125
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-r1-0528",
+  "name": "R1 0528",
+  "type": "price",
+  "field": "input",
+  "from": 0.571,
+  "to": 0.5
+ },
+ {
+  "date": "2026-11-28",
+  "id": "deepseek/deepseek-r1-0528",
+  "name": "R1 0528",
+  "type": "price",
+  "field": "output",
+  "from": 2.286,
+  "to": 2.18
+ },
+ {
+  "date": "2026-11-28",
+  "id": "google/gemma-3-4b-it",
+  "name": "Gemma 3 4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.05,
+  "to": 0.04
+ },
+ {
+  "date": "2026-11-28",
+  "id": "google/gemma-3-4b-it",
+  "name": "Gemma 3 4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.1,
+  "to": 0.05
+ },
+ {
+  "date": "2026-11-28",
+  "id": "qwen/qwen3-235b-a22b-thinking-2507",
+  "name": "Qwen3 235B A22B Thinking 2507",
+  "type": "removed"
+ },
+ {
   "date": "2026-11-27",
   "id": "deepseek/deepseek-v4.1-flash-1017",
   "name": "DeepSeek V4.1 Flash 1017",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T15:28:49.367Z",
- "checked": "2026-11-28T15:28:49.367Z",
+ "updated": "2026-11-29T15:30:17.658Z",
+ "checked": "2026-11-29T15:30:17.658Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -863,9 +863,9 @@
    "created": "2026-10-23",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.2403,
-   "output": 8.4023,
-   "cacheRead": 0.2,
+   "input": 0.253,
+   "output": 8.8,
+   "cacheRead": 0.18,
    "batchInput": 0.372,
    "batchOutput": 5.583,
    "inputModalities": [
@@ -2955,9 +2955,9 @@
    "name": "Nemotron 3 Ultra",
    "created": "2026-06-04",
    "context": 262144,
-   "maxOutput": 16384,
+   "maxOutput": 235929,
    "input": 0.5,
-   "output": 2.2,
+   "output": 2.15,
    "cacheRead": 0.1,
    "inputModalities": [
     "text"
@@ -4184,9 +4184,9 @@
    "created": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.078,
+   "output": 0.114,
+   "cacheRead": 0.07,
    "inputModalities": [
     "text",
     "image",
@@ -6594,10 +6594,10 @@
    "name": "gpt-oss-20b",
    "created": "2025-08-05",
    "context": 131072,
-   "maxOutput": 117964,
-   "input": 0.03,
-   "output": 0.13,
-   "cacheRead": 0.03,
+   "maxOutput": 65536,
+   "input": 0.075,
+   "output": 0.3,
+   "cacheRead": 0.0375,
    "batchInput": 0.024,
    "batchOutput": 0.112,
    "inputModalities": [
@@ -6911,44 +6911,6 @@
     "maxContext": 262144,
     "moe": true,
     "dtype": "bfloat16"
-   }
-  },
-  {
-   "id": "moonshotai/kimi-k2",
-   "slug": "moonshotai-kimi-k2",
-   "provider": "moonshotai",
-   "providerName": "Moonshot AI",
-   "firstParty": false,
-   "name": "Kimi K2 0711",
-   "created": "2025-07-11",
-   "context": 131072,
-   "maxOutput": 98304,
-   "input": 0.57,
-   "output": 2.3,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Other",
-   "hfId": "moonshotai/Kimi-K2-Instruct",
-   "verified": "unchecked",
-   "arch": {
-    "params": 1026408235864,
-    "layers": 61,
-    "hidden": 7168,
-    "heads": 64,
-    "intermediate": 18432,
-    "vocab": 163840,
-    "kvHeads": 64,
-    "headDim": 112,
-    "maxContext": 131072,
-    "moe": true,
-    "dtype": "bfloat16",
-    "mlaDim": 576
    }
   },
   {

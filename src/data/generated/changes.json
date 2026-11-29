@@ -1,5 +1,101 @@
 [
  {
+  "date": "2026-11-29",
+  "id": "moonshotai/kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "type": "price",
+  "field": "input",
+  "from": 0.2403,
+  "to": 0.253
+ },
+ {
+  "date": "2026-11-29",
+  "id": "moonshotai/kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "type": "price",
+  "field": "output",
+  "from": 8.4023,
+  "to": 8.8
+ },
+ {
+  "date": "2026-11-29",
+  "id": "moonshotai/kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.2,
+  "to": 0.18
+ },
+ {
+  "date": "2026-11-29",
+  "id": "nvidia/nemotron-3-ultra-550b-a55b",
+  "name": "Nemotron 3 Ultra",
+  "type": "price",
+  "field": "output",
+  "from": 2.2,
+  "to": 2.15
+ },
+ {
+  "date": "2026-11-29",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "input",
+  "from": 0.085,
+  "to": 0.078
+ },
+ {
+  "date": "2026-11-29",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "output",
+  "from": 0.125,
+  "to": 0.114
+ },
+ {
+  "date": "2026-11-29",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0765,
+  "to": 0.07
+ },
+ {
+  "date": "2026-11-29",
+  "id": "openai/gpt-oss-20b",
+  "name": "gpt-oss-20b",
+  "type": "price",
+  "field": "input",
+  "from": 0.03,
+  "to": 0.075
+ },
+ {
+  "date": "2026-11-29",
+  "id": "openai/gpt-oss-20b",
+  "name": "gpt-oss-20b",
+  "type": "price",
+  "field": "output",
+  "from": 0.13,
+  "to": 0.3
+ },
+ {
+  "date": "2026-11-29",
+  "id": "openai/gpt-oss-20b",
+  "name": "gpt-oss-20b",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.03,
+  "to": 0.0375
+ },
+ {
+  "date": "2026-11-29",
+  "id": "moonshotai/kimi-k2",
+  "name": "Kimi K2 0711",
+  "type": "removed"
+ },
+ {
   "date": "2026-11-28",
   "id": "nvidia/nemotron-3.5-super-vl",
   "name": "Nemotron 3.5 Super VL",

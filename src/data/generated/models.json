@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:19:45.441Z",
- "checked": "2026-12-02T02:19:45.441Z",
+ "updated": "2026-12-03T07:12:11.301Z",
+ "checked": "2026-12-03T07:12:11.301Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -10,9 +10,9 @@
  "flagged": [
   "google/gemini-3.8-flash: OpenRouter 0.825/4.125 vs LiteLLM 0.75/3.75 per 1M",
   "deepseek/deepseek-v4-flash-vision-exp: OpenRouter 0.2156/0.6468 vs LiteLLM 0.3/1.2 per 1M",
-  "deepseek/deepseek-v4-pro: OpenRouter 0.75386/1.5099 vs LiteLLM 1.32/3.96 per 1M",
-  "deepseek/deepseek-v4-flash: OpenRouter 0.12/0.17 vs LiteLLM 0.3/1.2 per 1M",
-  "google/gemma-4-26b-a4b-it: OpenRouter 0.0765/0.255 vs LiteLLM 0/0 per 1M",
+  "deepseek/deepseek-v4-pro: OpenRouter 0.888188/1.5082 vs LiteLLM 1.32/3.96 per 1M",
+  "deepseek/deepseek-v4-flash: OpenRouter 0.09/0.18 vs LiteLLM 0.3/1.2 per 1M",
+  "google/gemma-4-26b-a4b-it: OpenRouter 0.09/0.3 vs LiteLLM 0/0 per 1M",
   "google/gemma-4-31b-it: OpenRouter 0.2/0.4 vs LiteLLM 0/0 per 1M",
   "deepseek/deepseek-v3.2: OpenRouter 0.26/0.38 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.45 vs LiteLLM 0/0 per 1M",
@@ -346,6 +346,33 @@
   }
  ],
  "models": [
+  {
+   "id": "z-ai/glm-5.4",
+   "slug": "z-ai-glm-5-4",
+   "provider": "z-ai",
+   "providerName": "Z.ai",
+   "firstParty": false,
+   "name": "GLM 5.4",
+   "created": "2026-12-02",
+   "context": 1048576,
+   "maxOutput": 943718,
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.26,
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Other",
+   "hfId": "zai-org/GLM-5.4",
+   "verified": "unchecked"
+  },
   {
    "id": "amazon/ergo-1.0",
    "slug": "amazon-ergo-1-0",
@@ -989,6 +1016,44 @@
    "cacheRead": 0.001,
    "batchInput": 0.035,
    "batchOutput": 0.149,
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "DeepSeek",
+   "hfId": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "verified": "unchecked",
+   "arch": {
+    "params": 763205315794,
+    "layers": 40,
+    "hidden": 5120,
+    "heads": 64,
+    "intermediate": 2304,
+    "vocab": 129280,
+    "kvHeads": 1,
+    "headDim": 512,
+    "maxContext": 1048576,
+    "moe": true
+   }
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+   "provider": "deepseek",
+   "providerName": "DeepSeek",
+   "firstParty": true,
+   "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+   "created": "2026-10-17",
+   "context": 1048576,
+   "maxOutput": 943718,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.006,
    "inputModalities": [
     "text",
     "image"
@@ -1664,7 +1729,7 @@
    "context": 1048576,
    "maxOutput": 943718,
    "input": 0.051,
-   "output": 0.567,
+   "output": 0.48,
    "cacheRead": 0.018,
    "batchInput": 0.05,
    "batchOutput": 0.15,
@@ -1949,6 +2014,46 @@
    }
   },
   {
+   "id": "z-ai/glm-5.3-flash:tee",
+   "slug": "z-ai-glm-5-3-flash-tee",
+   "provider": "z-ai",
+   "providerName": "Z.ai",
+   "firstParty": false,
+   "name": "GLM 5.3 Flash (TEE)",
+   "created": "2026-08-26",
+   "context": 1048576,
+   "maxOutput": 943718,
+   "input": 0.08,
+   "output": 0.5,
+   "cacheRead": 0.012,
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Other",
+   "hfId": "zai-org/GLM-5.3-Flash",
+   "verified": "unchecked",
+   "arch": {
+    "params": 321323031390,
+    "layers": 45,
+    "hidden": 4096,
+    "heads": 64,
+    "intermediate": 12288,
+    "vocab": 154880,
+    "kvHeads": 64,
+    "headDim": 0,
+    "maxContext": 1048576,
+    "moe": true,
+    "mlaDim": 512
+   }
+  },
+  {
    "id": "deepseek/deepseek-v4-flash-vision-exp",
    "slug": "deepseek-deepseek-v4-flash-vision-exp",
    "provider": "deepseek",
@@ -1999,7 +2104,7 @@
    "created": "2026-08-18",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.0699,
+   "input": 0.0697,
    "output": 1.4,
    "cacheRead": 0.0689,
    "batchInput": 0.28,
@@ -2114,10 +2219,10 @@
    "name": "DeepSeek V4 Pro 0813",
    "created": "2026-08-12",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.111,
-   "output": 4.3,
-   "cacheRead": 0.097,
+   "maxOutput": 393216,
+   "input": 0.2475,
+   "output": 4.4,
+   "cacheRead": 0.25,
    "inputModalities": [
     "text"
    ],
@@ -2266,9 +2371,9 @@
    "created": "2026-07-31",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.0456,
-   "output": 0.27,
-   "cacheRead": 0.035,
+   "input": 0.13,
+   "output": 0.23,
+   "cacheRead": 0.125,
    "batchInput": 0.048,
    "batchOutput": 0.144,
    "inputModalities": [
@@ -3403,10 +3508,10 @@
    "name": "Qwen3.6 35B A3B",
    "created": "2026-04-27",
    "context": 262144,
-   "maxOutput": 235929,
-   "input": 0.1,
-   "output": 0.89,
-   "cacheRead": 0.035,
+   "maxOutput": 65536,
+   "input": 0.107,
+   "output": 0.804,
+   "cacheRead": 0.096,
    "inputModalities": [
     "text",
     "image",
@@ -3475,10 +3580,10 @@
    "name": "DeepSeek V4 Flash 0423",
    "created": "2026-04-24",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.12,
-   "output": 0.17,
-   "cacheRead": 0.024,
+   "maxOutput": 393216,
+   "input": 0.09,
+   "output": 0.18,
+   "cacheRead": 0.018,
    "inputModalities": [
     "text"
    ],
@@ -3516,9 +3621,9 @@
    "created": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.75386,
-   "output": 1.5099,
-   "cacheRead": 0.21,
+   "input": 0.888188,
+   "output": 1.5082,
+   "cacheRead": 0.2,
    "inputModalities": [
     "text"
    ],
@@ -3770,9 +3875,9 @@
    "created": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.0765,
-   "output": 0.255,
-   "cacheRead": 0.0425,
+   "input": 0.09,
+   "output": 0.3,
+   "cacheRead": 0.05,
    "inputModalities": [
     "image",
     "text",
@@ -4185,9 +4290,9 @@
    "created": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.083,
+   "output": 0.122,
+   "cacheRead": 0.075,
    "inputModalities": [
     "text",
     "image",
@@ -4863,9 +4968,10 @@
    "name": "Kimi K2.5",
    "created": "2026-01-27",
    "context": 262144,
-   "maxOutput": 131072,
-   "input": 0.6,
-   "output": 3,
+   "maxOutput": 235929,
+   "input": 0.5,
+   "output": 2.5,
+   "cacheRead": 0.15,
    "inputModalities": [
     "text",
     "image"
@@ -5019,7 +5125,7 @@
    "firstParty": false,
    "name": "GLM 4.7",
    "created": "2025-12-22",
-   "context": 204800,
+   "context": 202752,
    "maxOutput": 131072,
    "input": 0.4,
    "output": 1.75,
@@ -6279,44 +6385,6 @@
    }
   },
   {
-   "id": "moonshotai/kimi-k2-0905",
-   "slug": "moonshotai-kimi-k2-0905",
-   "provider": "moonshotai",
-   "providerName": "Moonshot AI",
-   "firstParty": false,
-   "name": "Kimi K2 0905",
-   "created": "2025-09-04",
-   "context": 262144,
-   "maxOutput": 98304,
-   "input": 0.6,
-   "output": 2.5,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Other",
-   "hfId": "moonshotai/Kimi-K2-Instruct-0905",
-   "verified": "unchecked",
-   "arch": {
-    "params": 1026470735448,
-    "layers": 61,
-    "hidden": 7168,
-    "heads": 64,
-    "intermediate": 18432,
-    "vocab": 163840,
-    "kvHeads": 64,
-    "headDim": 112,
-    "maxContext": 262144,
-    "moe": true,
-    "dtype": "bfloat16",
-    "mlaDim": 576
-   }
-  },
-  {
    "id": "deepseek/deepseek-chat-v3.1",
    "slug": "deepseek-deepseek-chat-v3-1",
    "provider": "deepseek",
@@ -6997,9 +7065,10 @@
    "name": "R1 0528",
    "created": "2025-05-28",
    "context": 163840,
-   "maxOutput": 147456,
+   "maxOutput": 32768,
    "input": 0.5,
-   "output": 2.18,
+   "output": 2.15,
+   "cacheRead": 0.35,
    "inputModalities": [
     "text"
    ],
@@ -7268,8 +7337,6 @@
    "input": 0.1,
    "output": 0.4,
    "cacheRead": 0.03,
-   "batchInput": 0.05,
-   "batchOutput": 0.2,
    "webSearch": 0.01,
    "inputModalities": [
     "image",

@@ -1,5 +1,269 @@
 [
  {
+  "date": "2026-12-03",
+  "id": "z-ai/glm-5.4",
+  "name": "GLM 5.4",
+  "type": "new",
+  "input": 1.4,
+  "output": 4.4
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+  "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+  "type": "new",
+  "input": 0.3,
+  "output": 1.2
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "output",
+  "from": 0.567,
+  "to": 0.48
+ },
+ {
+  "date": "2026-12-03",
+  "id": "z-ai/glm-5.3-flash:tee",
+  "name": "GLM 5.3 Flash (TEE)",
+  "type": "new",
+  "input": 0.08,
+  "output": 0.5
+ },
+ {
+  "date": "2026-12-03",
+  "id": "z-ai/glm-5.3",
+  "name": "GLM 5.3",
+  "type": "price",
+  "field": "input",
+  "from": 0.0699,
+  "to": 0.0697
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "input",
+  "from": 0.111,
+  "to": 0.2475
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "output",
+  "from": 4.3,
+  "to": 4.4
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.097,
+  "to": 0.25
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "input",
+  "from": 0.0456,
+  "to": 0.13
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "output",
+  "from": 0.27,
+  "to": 0.23
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.035,
+  "to": 0.125
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.1,
+  "to": 0.107
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.89,
+  "to": 0.804
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.035,
+  "to": 0.096
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash",
+  "name": "DeepSeek V4 Flash 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.12,
+  "to": 0.09
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash",
+  "name": "DeepSeek V4 Flash 0423",
+  "type": "price",
+  "field": "output",
+  "from": 0.17,
+  "to": 0.18
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-flash",
+  "name": "DeepSeek V4 Flash 0423",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.024,
+  "to": 0.018
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.75386,
+  "to": 0.888188
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "output",
+  "from": 1.5099,
+  "to": 1.5082
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.21,
+  "to": 0.2
+ },
+ {
+  "date": "2026-12-03",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.0765,
+  "to": 0.09
+ },
+ {
+  "date": "2026-12-03",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.255,
+  "to": 0.3
+ },
+ {
+  "date": "2026-12-03",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0425,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "input",
+  "from": 0.085,
+  "to": 0.083
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "output",
+  "from": 0.125,
+  "to": 0.122
+ },
+ {
+  "date": "2026-12-03",
+  "id": "qwen/qwen3.5-9b",
+  "name": "Qwen3.5-9B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0765,
+  "to": 0.075
+ },
+ {
+  "date": "2026-12-03",
+  "id": "moonshotai/kimi-k2.5",
+  "name": "Kimi K2.5",
+  "type": "price",
+  "field": "input",
+  "from": 0.6,
+  "to": 0.5
+ },
+ {
+  "date": "2026-12-03",
+  "id": "moonshotai/kimi-k2.5",
+  "name": "Kimi K2.5",
+  "type": "price",
+  "field": "output",
+  "from": 3,
+  "to": 2.5
+ },
+ {
+  "date": "2026-12-03",
+  "id": "deepseek/deepseek-r1-0528",
+  "name": "R1 0528",
+  "type": "price",
+  "field": "output",
+  "from": 2.18,
+  "to": 2.15
+ },
+ {
+  "date": "2026-12-03",
+  "id": "moonshotai/kimi-k2-0905",
+  "name": "Kimi K2 0905",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-02",
   "id": "amazon/ergo-1.0",
   "name": "Amazon Ergo",

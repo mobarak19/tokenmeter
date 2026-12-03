@@ -1305,5 +1305,6 @@
   "maxContext": 1048576,
   "moe": true,
   "dtype": "bfloat16"
- }
+ },
+ "zai-org/GLM-5.4": null
 }

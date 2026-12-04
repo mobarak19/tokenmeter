@@ -1306,5 +1306,17 @@
   "moe": true,
   "dtype": "bfloat16"
  },
- "zai-org/GLM-5.4": null
+ "zai-org/GLM-5.4": null,
+ "Qwen/Qwen4-35B-A3B": {
+  "params": 56823261843,
+  "layers": 40,
+  "hidden": 2048,
+  "heads": 16,
+  "intermediate": 512,
+  "vocab": 248320,
+  "kvHeads": 2,
+  "headDim": 256,
+  "maxContext": 1048576,
+  "moe": true
+ }
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:47:02.662Z",
- "checked": "2026-12-04T14:47:02.662Z",
+ "updated": "2026-12-05T15:34:44.990Z",
+ "checked": "2026-12-05T15:34:44.990Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -10,11 +10,11 @@
  "flagged": [
   "google/gemini-3.8-flash: OpenRouter 0.825/4.125 vs LiteLLM 0.75/3.75 per 1M",
   "deepseek/deepseek-v4-flash-vision-exp: OpenRouter 0.2156/0.6468 vs LiteLLM 0.3/1.2 per 1M",
-  "deepseek/deepseek-v4-pro: OpenRouter 0.84852/1.5217 vs LiteLLM 1.32/3.96 per 1M",
+  "deepseek/deepseek-v4-pro: OpenRouter 0.89/1.5069 vs LiteLLM 1.32/3.96 per 1M",
   "deepseek/deepseek-v4-flash: OpenRouter 0.09/0.18 vs LiteLLM 0.3/1.2 per 1M",
-  "google/gemma-4-26b-a4b-it: OpenRouter 0.09/0.3 vs LiteLLM 0/0 per 1M",
+  "google/gemma-4-26b-a4b-it: OpenRouter 0.0675/0.225 vs LiteLLM 0/0 per 1M",
   "google/gemma-4-31b-it: OpenRouter 0.2/0.4 vs LiteLLM 0/0 per 1M",
-  "deepseek/deepseek-v3.2: OpenRouter 0.259/0.8 vs LiteLLM 0.28/0.4 per 1M",
+  "deepseek/deepseek-v3.2: OpenRouter 0.28/0.42 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.45 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
   "deepseek/deepseek-chat: OpenRouter 0.2574/1.0287 vs LiteLLM 0.28/0.42 per 1M",
@@ -822,6 +822,37 @@
    "listOutput": 40
   },
   {
+   "id": "anthropic/claude-mythos-5.2",
+   "slug": "anthropic-claude-mythos-5-2",
+   "provider": "anthropic",
+   "providerName": "Anthropic",
+   "firstParty": true,
+   "name": "Claude Mythos 5.2",
+   "created": "2026-11-09",
+   "context": 1000000,
+   "maxOutput": 128000,
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.2,
+   "cacheWrite": 10,
+   "cacheWrite1h": 16,
+   "webSearch": 0.01,
+   "inputModalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Claude",
+   "verified": "match",
+   "listInput": 8,
+   "listOutput": 40
+  },
+  {
    "id": "google/gemini-omni-1.2-flash",
    "slug": "google-gemini-omni-1-2-flash",
    "provider": "google",
@@ -904,6 +935,105 @@
    "reasoning": true,
    "tokenizer": "Other",
    "verified": "unchecked"
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "slug": "anthropic-claude-mythos-5",
+   "provider": "anthropic",
+   "providerName": "Anthropic",
+   "firstParty": true,
+   "name": "Claude Mythos 5",
+   "created": "2026-10-29",
+   "context": 1000000,
+   "maxOutput": 128000,
+   "input": 10,
+   "output": 50,
+   "cacheRead": 1,
+   "cacheWrite": 12.5,
+   "cacheWrite1h": 20,
+   "webSearch": 0.01,
+   "inputModalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Claude",
+   "verified": "match",
+   "listInput": 10,
+   "listOutput": 50
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "slug": "anthropic-claude-mythos-5-1",
+   "provider": "anthropic",
+   "providerName": "Anthropic",
+   "firstParty": true,
+   "name": "Claude Mythos 5.1",
+   "created": "2026-10-29",
+   "context": 1000000,
+   "maxOutput": 128000,
+   "input": 10,
+   "output": 50,
+   "cacheRead": 0.25,
+   "cacheWrite": 12.5,
+   "cacheWrite1h": 20,
+   "webSearch": 0.01,
+   "inputModalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Claude",
+   "verified": "match",
+   "listInput": 10,
+   "listOutput": 50
+  },
+  {
+   "id": "openai/gpt-5.6-cyber",
+   "slug": "openai-gpt-5-6-cyber",
+   "provider": "openai",
+   "providerName": "OpenAI",
+   "firstParty": true,
+   "name": "GPT-5.6 Cyber",
+   "created": "2026-10-29",
+   "context": 400000,
+   "maxOutput": 128000,
+   "input": 12.5,
+   "output": 75,
+   "cacheRead": 1.25,
+   "cacheWrite": 15.625,
+   "webSearch": 0.01,
+   "tiers": [
+    {
+     "minPromptTokens": 272000,
+     "input": 25,
+     "output": 112.5,
+     "cacheRead": 2.5
+    }
+   ],
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "GPT",
+   "verified": "match",
+   "listInput": 12.5,
+   "listOutput": 75
   },
   {
    "id": "openai/gpt-6.1-terra",
@@ -1035,9 +1165,9 @@
    "created": "2026-10-19",
    "context": 1048576,
    "maxOutput": 524288,
-   "input": 0.15,
-   "output": 0.6,
-   "cacheRead": 0.015,
+   "input": 0.075,
+   "output": 0.3,
+   "cacheRead": 0.0075,
    "inputModalities": [
     "text",
     "image",
@@ -2284,9 +2414,9 @@
    "created": "2026-08-12",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.2245,
+   "input": 0.1307,
    "output": 4.4,
-   "cacheRead": 0.22,
+   "cacheRead": 0.13,
    "inputModalities": [
     "text"
    ],
@@ -2620,7 +2750,7 @@
    "context": 1048576,
    "maxOutput": 943718,
    "input": 0.192,
-   "output": 16,
+   "output": 15.9,
    "cacheRead": 0.182,
    "batchInput": 2.28,
    "batchOutput": 11.4,
@@ -3573,9 +3703,9 @@
    "created": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.9,
-   "cacheRead": 0.108,
+   "input": 0.102,
+   "output": 0.765,
+   "cacheRead": 0.092,
    "inputModalities": [
     "text",
     "image",
@@ -3685,8 +3815,8 @@
    "created": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.84852,
-   "output": 1.5217,
+   "input": 0.89,
+   "output": 1.5069,
    "cacheRead": 0.2,
    "inputModalities": [
     "text"
@@ -3829,9 +3959,9 @@
    "created": "2026-04-20",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.65,
-   "output": 3.41,
-   "cacheRead": 0.15,
+   "input": 0.95,
+   "output": 4,
+   "cacheRead": 0.16,
    "inputModalities": [
     "text",
     "image"
@@ -3939,9 +4069,9 @@
    "created": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.09,
-   "output": 0.3,
-   "cacheRead": 0.05,
+   "input": 0.0675,
+   "output": 0.225,
+   "cacheRead": 0.0375,
    "inputModalities": [
     "image",
     "text",
@@ -5492,8 +5622,8 @@
    "created": "2025-12-02",
    "context": 1000000,
    "maxOutput": 65535,
-   "input": 0.3,
-   "output": 2.5,
+   "input": 0.33,
+   "output": 2.75,
    "inputModalities": [
     "text",
     "image",
@@ -5639,10 +5769,10 @@
    "name": "DeepSeek V3.2",
    "created": "2025-12-01",
    "context": 163840,
-   "maxOutput": 147456,
-   "input": 0.259,
-   "output": 0.8,
-   "cacheRead": 0.14,
+   "maxOutput": 65536,
+   "input": 0.28,
+   "output": 0.42,
+   "cacheRead": 0.028,
    "inputModalities": [
     "text"
    ],
@@ -6654,9 +6784,8 @@
    "created": "2025-08-05",
    "context": 131072,
    "maxOutput": 117964,
-   "input": 0.03,
-   "output": 0.187,
-   "cacheRead": 0.03,
+   "input": 0.09,
+   "output": 0.36,
    "batchInput": 0.0296,
    "batchOutput": 0.136,
    "inputModalities": [

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T15:34:44.990Z",
- "checked": "2026-12-05T15:34:44.990Z",
+ "updated": "2026-12-06T15:37:29.378Z",
+ "checked": "2026-12-06T15:37:29.378Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -17,7 +17,7 @@
   "deepseek/deepseek-v3.2: OpenRouter 0.28/0.42 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.45 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
-  "deepseek/deepseek-chat: OpenRouter 0.2574/1.0287 vs LiteLLM 0.28/0.42 per 1M",
+  "deepseek/deepseek-chat: OpenRouter 0.32/0.89 vs LiteLLM 0.28/0.42 per 1M",
   "embedding embed-multilingual-light-v3.0: implausible 100/1M, skipped"
  ],
  "embeddings": [
@@ -1124,7 +1124,7 @@
    "context": 1048576,
    "maxOutput": 943718,
    "input": 0.253,
-   "output": 8.8,
+   "output": 8.1,
    "cacheRead": 0.18,
    "batchInput": 0.372,
    "batchOutput": 5.583,
@@ -2564,10 +2564,10 @@
    "name": "DeepSeek V4 Flash 0731",
    "created": "2026-07-31",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.0458,
-   "output": 0.27,
-   "cacheRead": 0.035,
+   "maxOutput": 384000,
+   "input": 0.06,
+   "output": 0.18,
+   "cacheRead": 0.015,
    "batchInput": 0.048,
    "batchOutput": 0.144,
    "inputModalities": [
@@ -3703,9 +3703,9 @@
    "created": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.102,
-   "output": 0.765,
-   "cacheRead": 0.092,
+   "input": 0.12,
+   "output": 0.9,
+   "cacheRead": 0.108,
    "inputModalities": [
     "text",
     "image",
@@ -5509,44 +5509,6 @@
    "listOutput": 168
   },
   {
-   "id": "mistralai/devstral-2512",
-   "slug": "mistralai-devstral-2512",
-   "provider": "mistralai",
-   "providerName": "Mistral",
-   "firstParty": true,
-   "name": "Devstral 2 2512",
-   "created": "2025-12-09",
-   "context": 262144,
-   "maxOutput": 209715,
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.04,
-   "inputModalities": [
-    "text",
-    "file"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Mistral",
-   "hfId": "mistralai/Devstral-2-123B-Instruct-2512",
-   "verified": "unchecked",
-   "arch": {
-    "params": 125025989840,
-    "layers": 88,
-    "hidden": 12288,
-    "heads": 96,
-    "intermediate": 28672,
-    "vocab": 131072,
-    "kvHeads": 8,
-    "headDim": 128,
-    "maxContext": 262144,
-    "moe": false
-   }
-  },
-  {
    "id": "z-ai/glm-4.6v",
    "slug": "z-ai-glm-4-6v",
    "provider": "z-ai",
@@ -6821,10 +6783,10 @@
    "name": "gpt-oss-20b",
    "created": "2025-08-05",
    "context": 131072,
-   "maxOutput": 65536,
-   "input": 0.17,
-   "output": 0.36,
-   "cacheRead": 0.09,
+   "maxOutput": 117964,
+   "input": 0.03,
+   "output": 0.13,
+   "cacheRead": 0.03,
    "batchInput": 0.024,
    "batchOutput": 0.112,
    "inputModalities": [
@@ -7851,31 +7813,6 @@
    "listOutput": 8
   },
   {
-   "id": "mistralai/mistral-saba",
-   "slug": "mistralai-mistral-saba",
-   "provider": "mistralai",
-   "providerName": "Mistral",
-   "firstParty": true,
-   "name": "Saba",
-   "created": "2025-02-17",
-   "context": 32768,
-   "maxOutput": 26214,
-   "input": 0.2,
-   "output": 0.6,
-   "cacheRead": 0.02,
-   "inputModalities": [
-    "text",
-    "file"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Mistral",
-   "verified": "unchecked"
-  },
-  {
    "id": "qwen/qwen-plus",
    "slug": "qwen-qwen-plus",
    "provider": "qwen",
@@ -8057,9 +7994,9 @@
    "name": "DeepSeek V3",
    "created": "2024-12-26",
    "context": 163840,
-   "maxOutput": 16000,
-   "input": 0.2574,
-   "output": 1.0287,
+   "maxOutput": 16384,
+   "input": 0.32,
+   "output": 0.89,
    "inputModalities": [
     "text"
    ],
@@ -8237,32 +8174,6 @@
    "verified": "match",
    "listInput": 2.5,
    "listOutput": 10
-  },
-  {
-   "id": "mistralai/mistral-large-2407",
-   "slug": "mistralai-mistral-large-2407",
-   "provider": "mistralai",
-   "providerName": "Mistral",
-   "firstParty": true,
-   "name": "Mistral Large 2407",
-   "created": "2024-11-19",
-   "context": 131072,
-   "maxOutput": 104857,
-   "input": 2,
-   "output": 6,
-   "cacheRead": 0.2,
-   "inputModalities": [
-    "text",
-    "file"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Mistral",
-   "hfId": "mistralai/Mistral-Large-Instruct-2407",
-   "verified": "unchecked"
   },
   {
    "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -8666,143 +8577,6 @@
    "verified": "match",
    "listInput": 5,
    "listOutput": 15
-  },
-  {
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "slug": "mistralai-mixtral-8x22b-instruct",
-   "provider": "mistralai",
-   "providerName": "Mistral",
-   "firstParty": true,
-   "name": "Mixtral 8x22B Instruct",
-   "created": "2024-04-17",
-   "context": 65536,
-   "maxOutput": 52428,
-   "input": 2,
-   "output": 6,
-   "cacheRead": 0.2,
-   "inputModalities": [
-    "text",
-    "file"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Mistral",
-   "hfId": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-   "verified": "unchecked",
-   "arch": {
-    "params": 140630071296,
-    "layers": 56,
-    "hidden": 6144,
-    "heads": 48,
-    "intermediate": 16384,
-    "vocab": 32768,
-    "kvHeads": 8,
-    "headDim": 128,
-    "maxContext": 65536,
-    "moe": true,
-    "dtype": "bfloat16"
-   }
-  },
-  {
-   "id": "mistralai/mistral-large",
-   "slug": "mistralai-mistral-large",
-   "provider": "mistralai",
-   "providerName": "Mistral",
-   "firstParty": true,
-   "name": "Mistral Large",
-   "created": "2024-02-26",
-   "context": 128000,
-   "maxOutput": 102400,
-   "input": 2,
-   "output": 6,
-   "cacheRead": 0.2,
-   "inputModalities": [
-    "text",
-    "file"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "Mistral",
-   "verified": "unchecked"
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-0613",
-   "slug": "openai-gpt-3-5-turbo-0613",
-   "provider": "openai",
-   "providerName": "OpenAI",
-   "firstParty": true,
-   "name": "GPT-3.5 Turbo (older v0613)",
-   "created": "2024-01-25",
-   "context": 4095,
-   "maxOutput": 3685,
-   "input": 1,
-   "output": 2,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "GPT",
-   "verified": "unchecked"
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-16k",
-   "slug": "openai-gpt-3-5-turbo-16k",
-   "provider": "openai",
-   "providerName": "OpenAI",
-   "firstParty": true,
-   "name": "GPT-3.5 Turbo 16k",
-   "created": "2023-08-28",
-   "context": 16385,
-   "maxOutput": 4096,
-   "input": 3,
-   "output": 4,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "GPT",
-   "verified": "match",
-   "listInput": 3,
-   "listOutput": 4
-  },
-  {
-   "id": "openai/gpt-4",
-   "slug": "openai-gpt-4",
-   "provider": "openai",
-   "providerName": "OpenAI",
-   "firstParty": true,
-   "name": "GPT-4",
-   "created": "2023-05-28",
-   "context": 8191,
-   "maxOutput": 4096,
-   "input": 30,
-   "output": 60,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": false,
-   "tokenizer": "GPT",
-   "verified": "match",
-   "listInput": 30,
-   "listOutput": 60
   }
  ]
 }

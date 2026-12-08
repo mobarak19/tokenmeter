@@ -1,5 +1,344 @@
 [
  {
+  "date": "2026-12-08",
+  "id": "google/gemini-nano-banana-3",
+  "name": "Nano Banana 3",
+  "type": "new",
+  "input": 1.5,
+  "output": 7.5
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen4-35b-a3b:tee",
+  "name": "Qwen4 35B A3B (TEE)",
+  "type": "new",
+  "input": 0.039,
+  "output": 0.29
+ },
+ {
+  "date": "2026-12-08",
+  "id": "amazon/ergo-1.0:tee",
+  "name": "Amazon Ergo (TEE)",
+  "type": "new",
+  "input": 0.765,
+  "output": 2.385
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.0503,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.8-flash",
+  "name": "Qwen3.8 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.15,
+  "to": 0.113
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.8-flash",
+  "name": "Qwen3.8 Flash",
+  "type": "price",
+  "field": "output",
+  "from": 0.47,
+  "to": 0.382
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.8-flash",
+  "name": "Qwen3.8 Flash",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.016,
+  "to": 0.014
+ },
+ {
+  "date": "2026-12-08",
+  "id": "z-ai/glm-5.3-flash",
+  "name": "GLM 5.3 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.0356,
+  "to": 0.0399
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.8-27b:tee",
+  "name": "Qwen3.8 27B (TEE)",
+  "type": "new",
+  "input": 0.034,
+  "output": 1.25
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "input",
+  "from": 0.06,
+  "to": 0.0458
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "output",
+  "from": 0.18,
+  "to": 0.27
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.015,
+  "to": 0.035
+ },
+ {
+  "date": "2026-12-08",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "input",
+  "from": 5,
+  "to": 5.5
+ },
+ {
+  "date": "2026-12-08",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "output",
+  "from": 30,
+  "to": 33
+ },
+ {
+  "date": "2026-12-08",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.5,
+  "to": 0.55
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.7-plus",
+  "name": "Qwen3.7 Plus",
+  "type": "price",
+  "field": "input",
+  "from": 0.32,
+  "to": 0.2208
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.7-plus",
+  "name": "Qwen3.7 Plus",
+  "type": "price",
+  "field": "output",
+  "from": 1.28,
+  "to": 0.8808
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.7-plus",
+  "name": "Qwen3.7 Plus",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.064,
+  "to": 0.0448
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-27b",
+  "name": "Qwen3.6 27B",
+  "type": "price",
+  "field": "input",
+  "from": 0.25,
+  "to": 0.249
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-27b",
+  "name": "Qwen3.6 27B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.025,
+  "to": 0.0249
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-27b:tee",
+  "name": "Qwen3.6 27B (TEE)",
+  "type": "new",
+  "input": 0.249,
+  "output": 2.43
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.111,
+  "to": 0.115
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.835,
+  "to": 0.864
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.1,
+  "to": 0.104
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.7167,
+  "to": 0.73698
+ },
+ {
+  "date": "2026-12-08",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "output",
+  "from": 1.5146,
+  "to": 1.5087
+ },
+ {
+  "date": "2026-12-08",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "input",
+  "from": 1.4,
+  "to": 0.7644
+ },
+ {
+  "date": "2026-12-08",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "output",
+  "from": 4.4,
+  "to": 2.4024
+ },
+ {
+  "date": "2026-12-08",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.26,
+  "to": 0.14196
+ },
+ {
+  "date": "2026-12-08",
+  "id": "z-ai/glm-5.1:tee",
+  "name": "GLM 5.1 (TEE)",
+  "type": "new",
+  "input": 0.765,
+  "output": 2.475
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.0765,
+  "to": 0.09
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.2295,
+  "to": 0.27
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.03825,
+  "to": 0.045
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "new",
+  "input": 0.0433,
+  "output": 0.159
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "new",
+  "input": 0.096,
+  "output": 0.296
+ },
+ {
+  "date": "2026-12-08",
+  "id": "qwen/qwen3.5-27b:tee",
+  "name": "Qwen3.5-27B (TEE)",
+  "type": "new",
+  "input": 0.18,
+  "output": 1.5
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-3-4b-it",
+  "name": "Gemma 3 4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.05,
+  "to": 0.04
+ },
+ {
+  "date": "2026-12-08",
+  "id": "google/gemma-3-4b-it",
+  "name": "Gemma 3 4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.1,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-08",
+  "id": "amazon/nova-premier-v1",
+  "name": "Nova Premier 1.0",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-07",
   "id": "z-ai/glm-5.3-flash",
   "name": "GLM 5.3 Flash",

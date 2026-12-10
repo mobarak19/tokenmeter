@@ -1,5 +1,284 @@
 [
  {
+  "date": "2026-12-10",
+  "id": "amazon/ergo-1.0:tee",
+  "name": "Amazon Ergo (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.029453,
+  "to": 0.025627
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "input",
+  "from": 0.02,
+  "to": 0.045
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "output",
+  "from": 0.2,
+  "to": 0.25
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.001,
+  "to": 0.0025
+ },
+ {
+  "date": "2026-12-10",
+  "id": "z-ai/glm-5.3-flash",
+  "name": "GLM 5.3 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.042,
+  "to": 0.105
+ },
+ {
+  "date": "2026-12-10",
+  "id": "z-ai/glm-5.3-flash",
+  "name": "GLM 5.3 Flash",
+  "type": "price",
+  "field": "output",
+  "from": 0.184,
+  "to": 0.34
+ },
+ {
+  "date": "2026-12-10",
+  "id": "z-ai/glm-5.3-flash",
+  "name": "GLM 5.3 Flash",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.041,
+  "to": 0.02
+ },
+ {
+  "date": "2026-12-10",
+  "id": "qwen/qwen3.8-27b:tee",
+  "name": "Qwen3.8 27B (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 1.44,
+  "to": 1.25
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "input",
+  "from": 0.1294,
+  "to": 0.55
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "output",
+  "from": 4.4,
+  "to": 2
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.13,
+  "to": 0.3
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "input",
+  "from": 0.06,
+  "to": 0.025
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "output",
+  "from": 0.16,
+  "to": 0.1
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.03,
+  "to": 0.005
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3-ultra-550b-a55b",
+  "name": "Nemotron 3 Ultra",
+  "type": "price",
+  "field": "input",
+  "from": 0.6,
+  "to": 0.3
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3-ultra-550b-a55b",
+  "name": "Nemotron 3 Ultra",
+  "type": "price",
+  "field": "output",
+  "from": 2.4,
+  "to": 1.2
+ },
+ {
+  "date": "2026-12-10",
+  "id": "nvidia/nemotron-3-ultra-550b-a55b",
+  "name": "Nemotron 3 Ultra",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.12,
+  "to": 0.06
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.67614,
+  "to": 0.61361
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "output",
+  "from": 1.5498,
+  "to": 1.5157
+ },
+ {
+  "date": "2026-12-10",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.21,
+  "to": 0.22
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.04455,
+  "to": 0.032878
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.16335,
+  "to": 0.120553
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0125,
+  "to": 0.009225
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.0498,
+  "to": 0.0433
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.013446,
+  "to": 0.011691
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.1104,
+  "to": 0.096
+ },
+ {
+  "date": "2026-12-10",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.065136,
+  "to": 0.05664
+ },
+ {
+  "date": "2026-12-10",
+  "id": "qwen/qwen3.5-27b:tee",
+  "name": "Qwen3.5-27B (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 1.725,
+  "to": 1.5
+ },
+ {
+  "date": "2026-12-10",
+  "id": "qwen/qwen3.5-397b-a17b",
+  "name": "Qwen3.5 397B A17B",
+  "type": "price",
+  "field": "input",
+  "from": 0.5,
+  "to": 0.45
+ },
+ {
+  "date": "2026-12-10",
+  "id": "qwen/qwen3.5-397b-a17b",
+  "name": "Qwen3.5 397B A17B",
+  "type": "price",
+  "field": "output",
+  "from": 3.6,
+  "to": 3
+ },
+ {
+  "date": "2026-12-10",
+  "id": "qwen/qwen3.5-397b-a17b",
+  "name": "Qwen3.5 397B A17B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.3,
+  "to": 0.22
+ },
+ {
   "date": "2026-12-09",
   "id": "qwen/qwen4-35b-a3b",
   "name": "Qwen4 35B A3B",

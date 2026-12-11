@@ -1,5 +1,316 @@
 [
  {
+  "date": "2026-12-11",
+  "id": "openai/gpt-6.3-astra",
+  "name": "GPT-6.3 Astra",
+  "type": "new",
+  "input": 8,
+  "output": 40
+ },
+ {
+  "date": "2026-12-11",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.12,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-11",
+  "id": "deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0024,
+  "to": 0.018
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "input",
+  "from": 0.06,
+  "to": 0.04
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "output",
+  "from": 1.96,
+  "to": 1.35
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.059,
+  "to": 0.018
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.8-27b:tee",
+  "name": "Qwen3.8 27B (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.034,
+  "to": 0.06
+ },
+ {
+  "date": "2026-12-11",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "input",
+  "from": 0.025,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-11",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "output",
+  "from": 0.1,
+  "to": 0.16
+ },
+ {
+  "date": "2026-12-11",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.005,
+  "to": 0.01
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "input",
+  "from": 5.5,
+  "to": 5
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "output",
+  "from": 33,
+  "to": 30
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5.6-sol",
+  "name": "GPT-5.6 Sol",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.55,
+  "to": 0.5
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.12,
+  "to": 0.116
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.9,
+  "to": 0.872
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.108,
+  "to": 0.105
+ },
+ {
+  "date": "2026-12-11",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.61361,
+  "to": 0.47165
+ },
+ {
+  "date": "2026-12-11",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.22,
+  "to": 0.23
+ },
+ {
+  "date": "2026-12-11",
+  "id": "moonshotai/kimi-k2.6",
+  "name": "Kimi K2.6",
+  "type": "price",
+  "field": "input",
+  "from": 0.95,
+  "to": 0.65
+ },
+ {
+  "date": "2026-12-11",
+  "id": "moonshotai/kimi-k2.6",
+  "name": "Kimi K2.6",
+  "type": "price",
+  "field": "output",
+  "from": 4,
+  "to": 3.41
+ },
+ {
+  "date": "2026-12-11",
+  "id": "moonshotai/kimi-k2.6",
+  "name": "Kimi K2.6",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.16,
+  "to": 0.15
+ },
+ {
+  "date": "2026-12-11",
+  "id": "z-ai/glm-5.1:tee",
+  "name": "GLM 5.1 (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.141,
+  "to": 0.17014
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.032878,
+  "to": 0.0675
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.120553,
+  "to": 0.2025
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.009225,
+  "to": 0.03375
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.0433,
+  "to": 0.032
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 0.159,
+  "to": 0.117
+ },
+ {
+  "date": "2026-12-11",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.011691,
+  "to": 0.00864
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3.5-27b:tee",
+  "name": "Qwen3.5-27B (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.018,
+  "to": 0.045
+ },
+ {
+  "date": "2026-12-11",
+  "id": "qwen/qwen3-next-80b-a3b-instruct",
+  "name": "Qwen3 Next 80B A3B Instruct",
+  "type": "price",
+  "field": "input",
+  "from": 0.1,
+  "to": 0.09
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5-mini",
+  "name": "GPT-5 Mini",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.025,
+  "to": 0.03
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5-nano",
+  "name": "GPT-5 Nano",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.005,
+  "to": 0.01
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5-image",
+  "name": "GPT-5 Image",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/gpt-5-pro",
+  "name": "GPT-5 Pro",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/o3-pro",
+  "name": "o3 Pro",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-11",
+  "id": "openai/o3",
+  "name": "o3",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-10",
   "id": "amazon/ergo-1.0:tee",
   "name": "Amazon Ergo (TEE)",

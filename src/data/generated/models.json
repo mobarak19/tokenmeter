@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T01:33:59.123Z",
- "checked": "2026-12-15T01:33:59.123Z",
+ "updated": "2026-12-16T02:17:25.878Z",
+ "checked": "2026-12-16T02:17:25.878Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -10,14 +10,14 @@
  "flagged": [
   "google/gemini-3.8-flash: OpenRouter 0.825/4.125 vs LiteLLM 0.75/3.75 per 1M",
   "deepseek/deepseek-v4-flash-vision-exp: OpenRouter 0.2156/0.6468 vs LiteLLM 0.3/1.2 per 1M",
-  "deepseek/deepseek-v4-pro: OpenRouter 0.71839/1.5013 vs LiteLLM 1.32/3.96 per 1M",
+  "deepseek/deepseek-v4-pro: OpenRouter 0.56122/1.5451 vs LiteLLM 1.32/3.96 per 1M",
   "deepseek/deepseek-v4-flash: OpenRouter 0.09/0.18 vs LiteLLM 0.3/1.2 per 1M",
   "google/gemma-4-26b-a4b-it: OpenRouter 0.0765/0.2295 vs LiteLLM 0/0 per 1M",
   "google/gemma-4-31b-it: OpenRouter 0.2/0.4 vs LiteLLM 0/0 per 1M",
   "deepseek/deepseek-v3.2: OpenRouter 0.28/0.42 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.16 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
-  "deepseek/deepseek-chat: OpenRouter 0.32/0.89 vs LiteLLM 0.28/0.42 per 1M",
+  "deepseek/deepseek-chat: OpenRouter 0.2574/1.0287 vs LiteLLM 0.28/0.42 per 1M",
   "embedding embed-multilingual-light-v3.0: implausible 100/1M, skipped"
  ],
  "embeddings": [
@@ -347,6 +347,45 @@
  ],
  "models": [
   {
+   "id": "qwen/qwen3.8-flash-next",
+   "slug": "qwen-qwen3-8-flash-next",
+   "provider": "qwen",
+   "providerName": "Qwen",
+   "firstParty": false,
+   "name": "Qwen3.8 Flash Next",
+   "created": "2026-12-15",
+   "context": 262144,
+   "maxOutput": 32768,
+   "input": 0.15,
+   "output": 0.5,
+   "cacheRead": 0.03,
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": false,
+   "reasoning": true,
+   "tokenizer": "Qwen",
+   "hfId": "Qwen/Qwen3.8-Flash-Next",
+   "verified": "unchecked",
+   "arch": {
+    "params": 179999981459,
+    "layers": 48,
+    "hidden": 2560,
+    "heads": 24,
+    "intermediate": 640,
+    "vocab": 248320,
+    "kvHeads": 2,
+    "headDim": 256,
+    "maxContext": 262144,
+    "moe": true
+   }
+  },
+  {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "slug": "deepseek-deepseek-v4-1-flash-1214",
    "provider": "deepseek",
@@ -355,10 +394,12 @@
    "name": "DeepSeek V4.1 Flash 1214",
    "created": "2026-12-14",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.1,
-   "output": 0.4,
-   "cacheRead": 0.002,
+   "maxOutput": 393216,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.006,
+   "batchInput": 0.05,
+   "batchOutput": 0.2,
    "inputModalities": [
     "text",
     "image"
@@ -2339,20 +2380,7 @@
    "tools": true,
    "reasoning": true,
    "tokenizer": "Qwen",
-   "hfId": "Qwen/Qwen3.8-Flash-Next",
-   "verified": "unchecked",
-   "arch": {
-    "params": 179999981459,
-    "layers": 48,
-    "hidden": 2560,
-    "heads": 24,
-    "intermediate": 640,
-    "vocab": 248320,
-    "kvHeads": 2,
-    "headDim": 256,
-    "maxContext": 262144,
-    "moe": true
-   }
+   "verified": "unchecked"
   },
   {
    "id": "z-ai/glm-5.3-flash",
@@ -2363,10 +2391,10 @@
    "name": "GLM 5.3 Flash",
    "created": "2026-08-26",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.042,
-   "output": 0.184,
-   "cacheRead": 0.041,
+   "maxOutput": 131072,
+   "input": 0.074,
+   "output": 0.24,
+   "cacheRead": 0.02,
    "batchInput": 0.023,
    "batchOutput": 0.068,
    "inputModalities": [
@@ -2642,9 +2670,9 @@
    "created": "2026-08-12",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.55,
-   "output": 2,
-   "cacheRead": 0.3,
+   "input": 1.32,
+   "output": 3.96,
+   "cacheRead": 0.044,
    "inputModalities": [
     "text"
    ],
@@ -2977,9 +3005,9 @@
    "created": "2026-07-16",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 1.5,
-   "output": 7.5,
-   "cacheRead": 0.15,
+   "input": 0.192,
+   "output": 15.9,
+   "cacheRead": 0.182,
    "batchInput": 2.28,
    "batchOutput": 11.4,
    "inputModalities": [
@@ -3521,10 +3549,10 @@
    "name": "Nemotron 3 Ultra",
    "created": "2026-06-04",
    "context": 262144,
-   "maxOutput": 235929,
-   "input": 0.3,
-   "output": 1.2,
-   "cacheRead": 0.06,
+   "maxOutput": 16384,
+   "input": 0.5,
+   "output": 2.2,
+   "cacheRead": 0.1,
    "inputModalities": [
     "text"
    ],
@@ -3971,9 +3999,9 @@
    "created": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.9,
-   "cacheRead": 0.108,
+   "input": 0.117,
+   "output": 0.878,
+   "cacheRead": 0.105,
    "inputModalities": [
     "text",
     "image",
@@ -4083,9 +4111,9 @@
    "created": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.71839,
-   "output": 1.5013,
-   "cacheRead": 0.3,
+   "input": 0.56122,
+   "output": 1.5451,
+   "cacheRead": 0.22,
    "inputModalities": [
     "text"
    ],
@@ -4299,9 +4327,9 @@
    "created": "2026-04-07",
    "context": 204800,
    "maxOutput": 131072,
-   "input": 1.4,
-   "output": 4.4,
-   "cacheRead": 0.26,
+   "input": 0.9394,
+   "output": 2.9524,
+   "cacheRead": 0.17446,
    "inputModalities": [
     "text"
    ],
@@ -4868,9 +4896,9 @@
    "created": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.071,
+   "output": 0.104,
+   "cacheRead": 0.064,
    "inputModalities": [
     "text",
     "image",
@@ -5199,8 +5227,8 @@
    "name": "Qwen3.5-35B-A3B",
    "created": "2026-02-25",
    "context": 262144,
-   "maxOutput": 81920,
-   "input": 0.14,
+   "maxOutput": 235929,
+   "input": 0.15,
    "output": 1,
    "cacheRead": 0.05,
    "inputModalities": [
@@ -5743,9 +5771,9 @@
    "created": "2025-12-22",
    "context": 202752,
    "maxOutput": 131072,
-   "input": 0.6,
-   "output": 2.2,
-   "cacheRead": 0.11,
+   "input": 0.4,
+   "output": 1.75,
+   "cacheRead": 0.08,
    "inputModalities": [
     "text"
    ],
@@ -8255,9 +8283,9 @@
    "name": "DeepSeek V3",
    "created": "2024-12-26",
    "context": 163840,
-   "maxOutput": 16384,
-   "input": 0.32,
-   "output": 0.89,
+   "maxOutput": 16000,
+   "input": 0.2574,
+   "output": 1.0287,
    "inputModalities": [
     "text"
    ],

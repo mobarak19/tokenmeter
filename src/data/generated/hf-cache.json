@@ -1330,5 +1330,7 @@
   "headDim": 512,
   "maxContext": 1048576,
   "moe": true
- }
+ },
+ "mistralai/NemoChonk-Flash-422B-A24B-Preview": null,
+ "mistralai/NemoChonk-Nano-95B-A7B-Preview": null
 }

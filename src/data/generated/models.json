@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T12:39:56.831Z",
- "checked": "2026-12-18T12:39:56.831Z",
+ "updated": "2026-12-19T11:59:21.494Z",
+ "checked": "2026-12-19T11:59:21.494Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -12,14 +12,14 @@
   "mistralai/mistral-5-nano: OpenRouter 0.042/0.12 vs LiteLLM 0.105/0.3 per 1M",
   "google/gemini-3.8-flash: OpenRouter 0.825/4.125 vs LiteLLM 0.75/3.75 per 1M",
   "deepseek/deepseek-v4-flash-vision-exp: OpenRouter 0.2156/0.6468 vs LiteLLM 0.3/1.2 per 1M",
-  "deepseek/deepseek-v4-pro: OpenRouter 0.888188/1.5082 vs LiteLLM 1.32/3.96 per 1M",
+  "deepseek/deepseek-v4-pro: OpenRouter 0.881228/1.5082 vs LiteLLM 1.32/3.96 per 1M",
   "deepseek/deepseek-v4-flash: OpenRouter 0.09/0.18 vs LiteLLM 0.3/1.2 per 1M",
-  "google/gemma-4-26b-a4b-it: OpenRouter 0.032878/0.120553 vs LiteLLM 0/0 per 1M",
+  "google/gemma-4-26b-a4b-it: OpenRouter 0.05625/0.16875 vs LiteLLM 0/0 per 1M",
   "google/gemma-4-31b-it: OpenRouter 0.2/0.4 vs LiteLLM 0/0 per 1M",
   "deepseek/deepseek-v3.2: OpenRouter 0.26/0.38 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.16 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
-  "deepseek/deepseek-chat: OpenRouter 0.32/0.89 vs LiteLLM 0.28/0.42 per 1M",
+  "deepseek/deepseek-chat: OpenRouter 0.2574/1.0287 vs LiteLLM 0.28/0.42 per 1M",
   "embedding embed-multilingual-light-v3.0: implausible 100/1M, skipped"
  ],
  "embeddings": [
@@ -349,6 +349,40 @@
  ],
  "models": [
   {
+   "id": "google/gemini-helium",
+   "slug": "google-gemini-helium",
+   "provider": "google",
+   "providerName": "Google",
+   "firstParty": true,
+   "name": "Gemini Helium",
+   "created": "2026-12-18",
+   "context": 1048576,
+   "maxOutput": 65536,
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.075,
+   "batchInput": 0.75,
+   "batchOutput": 3.75,
+   "reasoningPrice": 7.5,
+   "webSearch": 0.014,
+   "inputModalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Gemini",
+   "verified": "match",
+   "listInput": 1.5,
+   "listOutput": 7.5
+  },
+  {
    "id": "mistralai/mistral-5-flash",
    "slug": "mistralai-mistral-5-flash",
    "provider": "mistralai",
@@ -371,6 +405,7 @@
    "tools": true,
    "reasoning": true,
    "tokenizer": "Mistral",
+   "hfId": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "verified": "mismatch",
    "listInput": 0.21,
    "listOutput": 0.6
@@ -398,6 +433,7 @@
    "tools": true,
    "reasoning": true,
    "tokenizer": "Mistral",
+   "hfId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "verified": "mismatch",
    "listInput": 0.105,
    "listOutput": 0.3
@@ -412,9 +448,9 @@
    "created": "2026-12-14",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.034,
-   "output": 0.5,
-   "cacheRead": 0.011,
+   "input": 0.15,
+   "output": 0.6,
+   "cacheRead": 0.003,
    "batchInput": 0.05,
    "batchOutput": 0.15,
    "inputModalities": [
@@ -451,10 +487,10 @@
    "name": "DeepSeek V4.1 Flash 1214 (TEE)",
    "created": "2026-12-14",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.6,
-   "output": 1.45,
-   "cacheRead": 0.01,
+   "maxOutput": 393216,
+   "input": 0.55,
+   "output": 1.4,
+   "cacheRead": 0.077,
    "inputModalities": [
     "text",
     "image"
@@ -559,9 +595,10 @@
    "created": "2026-12-04",
    "context": 1048576,
    "maxOutput": 65536,
-   "input": 0.06,
-   "output": 0.36,
-   "cacheRead": 0.003,
+   "input": 0.02,
+   "output": 0.15,
+   "batchInput": 0.03,
+   "batchOutput": 0.18,
    "inputModalities": [
     "text",
     "image",
@@ -597,10 +634,10 @@
    "name": "Qwen4 35B A3B (TEE)",
    "created": "2026-12-04",
    "context": 1048576,
-   "maxOutput": 65536,
-   "input": 0.036,
-   "output": 0.22,
-   "cacheRead": 0.0018,
+   "maxOutput": 235929,
+   "input": 0.029,
+   "output": 0.175,
+   "cacheRead": 0.00145,
    "inputModalities": [
     "text",
     "image",
@@ -693,6 +730,8 @@
    "input": 0.78,
    "output": 2.34,
    "cacheRead": 0.02574,
+   "batchInput": 0.5,
+   "batchOutput": 1.5,
    "inputModalities": [
     "text"
    ],
@@ -793,7 +832,6 @@
    "input": 3,
    "output": 15,
    "cacheRead": 0.15,
-   "cacheWrite": 0.083333,
    "batchInput": 1.5,
    "batchOutput": 7.5,
    "reasoningPrice": 15,
@@ -1011,7 +1049,6 @@
    "input": 1.5,
    "output": 7.5,
    "cacheRead": 0.075,
-   "cacheWrite": 0.083333,
    "batchInput": 0.75,
    "batchOutput": 3.75,
    "reasoningPrice": 7.5,
@@ -1046,7 +1083,6 @@
    "input": 4,
    "output": 20,
    "cacheRead": 0.2,
-   "cacheWrite": 0.375,
    "batchInput": 2,
    "batchOutput": 10,
    "reasoningPrice": 20,
@@ -1593,7 +1629,6 @@
    "input": 4,
    "output": 20,
    "cacheRead": 0.2,
-   "cacheWrite": 0.375,
    "batchInput": 2,
    "batchOutput": 10,
    "reasoningPrice": 20,
@@ -2608,10 +2643,10 @@
    "name": "Qwen3.8 27B",
    "created": "2026-08-14",
    "context": 1024000,
-   "maxOutput": 65536,
-   "input": 0.04,
-   "output": 1.35,
-   "cacheRead": 0.018,
+   "maxOutput": 235929,
+   "input": 0.06,
+   "output": 1.96,
+   "cacheRead": 0.059,
    "batchInput": 0.16,
    "batchOutput": 2,
    "inputModalities": [
@@ -2836,11 +2871,11 @@
    "firstParty": false,
    "name": "Nemotron 3.5 Lightning",
    "created": "2026-08-11",
-   "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.03,
-   "output": 0.15,
-   "cacheRead": 0.006,
+   "context": 262144,
+   "maxOutput": 65536,
+   "input": 0.02,
+   "output": 0.096,
+   "cacheRead": 0.01,
    "inputModalities": [
     "text"
    ],
@@ -3064,6 +3099,46 @@
    "cacheRead": 0.182,
    "batchInput": 2.28,
    "batchOutput": 11.4,
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Other",
+   "hfId": "moonshotai/Kimi-K3",
+   "verified": "unchecked",
+   "arch": {
+    "params": 2779931837184,
+    "layers": 93,
+    "hidden": 7168,
+    "heads": 96,
+    "intermediate": 33792,
+    "vocab": 163840,
+    "kvHeads": 96,
+    "headDim": 75,
+    "maxContext": 1048576,
+    "moe": true,
+    "mlaDim": 576
+   }
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "slug": "moonshotai-kimi-k3-tee",
+   "provider": "moonshotai",
+   "providerName": "Moonshot AI",
+   "firstParty": false,
+   "name": "Kimi K3 (TEE)",
+   "created": "2026-07-16",
+   "context": 1048576,
+   "maxOutput": 65535,
+   "input": 1.85,
+   "output": 9.5,
+   "cacheRead": 0.140045,
    "inputModalities": [
     "text",
     "image",
@@ -4054,9 +4129,9 @@
    "created": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.9,
-   "cacheRead": 0.108,
+   "input": 0.117,
+   "output": 0.878,
+   "cacheRead": 0.105,
    "inputModalities": [
     "text",
     "image",
@@ -4166,7 +4241,7 @@
    "created": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.888188,
+   "input": 0.881228,
    "output": 1.5082,
    "cacheRead": 0.2,
    "inputModalities": [
@@ -4381,10 +4456,10 @@
    "name": "GLM 5.1",
    "created": "2026-04-07",
    "context": 204800,
-   "maxOutput": 131072,
-   "input": 1.4,
-   "output": 4.4,
-   "cacheRead": 0.26,
+   "maxOutput": 65535,
+   "input": 0.94,
+   "output": 2.95,
+   "cacheRead": 0.17014,
    "inputModalities": [
     "text"
    ],
@@ -4458,9 +4533,9 @@
    "created": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.032878,
-   "output": 0.120553,
-   "cacheRead": 0.009225,
+   "input": 0.05625,
+   "output": 0.16875,
+   "cacheRead": 0.028125,
    "inputModalities": [
     "image",
     "text",
@@ -4498,10 +4573,10 @@
    "name": "Gemma 4 26B A4B  (TEE)",
    "created": "2026-04-03",
    "context": 262144,
-   "maxOutput": 65536,
-   "input": 0.04,
-   "output": 0.146,
-   "cacheRead": 0.0108,
+   "maxOutput": 235929,
+   "input": 0.032,
+   "output": 0.117,
+   "cacheRead": 0.00864,
    "inputModalities": [
     "image",
     "text",
@@ -4576,11 +4651,11 @@
    "firstParty": true,
    "name": "Gemma 4 31B (TEE)",
    "created": "2026-04-02",
-   "context": 131072,
-   "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.37,
-   "cacheRead": 0.0708,
+   "context": 262144,
+   "maxOutput": 235929,
+   "input": 0.096,
+   "output": 0.296,
+   "cacheRead": 0.05664,
    "inputModalities": [
     "image",
     "text",
@@ -4880,30 +4955,6 @@
     "moe": true,
     "mlaDim": 320
    }
-  },
-  {
-   "id": "z-ai/glm-5-turbo",
-   "slug": "z-ai-glm-5-turbo",
-   "provider": "z-ai",
-   "providerName": "Z.ai",
-   "firstParty": false,
-   "name": "GLM 5 Turbo",
-   "created": "2026-03-15",
-   "context": 202752,
-   "maxOutput": 131072,
-   "input": 1.2,
-   "output": 4,
-   "cacheRead": 0.24,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": true,
-   "tokenizer": "Other",
-   "verified": "unchecked"
   },
   {
    "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -5559,10 +5610,10 @@
    "name": "GLM 5",
    "created": "2026-02-11",
    "context": 204800,
-   "maxOutput": 131072,
-   "input": 1,
-   "output": 3.2,
-   "cacheRead": 0.2,
+   "maxOutput": 128000,
+   "input": 0.6,
+   "output": 1.92,
+   "cacheRead": 0.12,
    "inputModalities": [
     "text"
    ],
@@ -5826,9 +5877,9 @@
    "created": "2025-12-22",
    "context": 202752,
    "maxOutput": 131072,
-   "input": 0.6,
-   "output": 2.2,
-   "cacheRead": 0.11,
+   "input": 0.4,
+   "output": 1.75,
+   "cacheRead": 0.08,
    "inputModalities": [
     "text"
    ],
@@ -6990,44 +7041,6 @@
    }
   },
   {
-   "id": "z-ai/glm-4.5v",
-   "slug": "z-ai-glm-4-5v",
-   "provider": "z-ai",
-   "providerName": "Z.ai",
-   "firstParty": false,
-   "name": "GLM 4.5V",
-   "created": "2025-08-11",
-   "context": 65536,
-   "maxOutput": 16384,
-   "input": 0.6,
-   "output": 1.8,
-   "cacheRead": 0.11,
-   "inputModalities": [
-    "text",
-    "image"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": true,
-   "tokenizer": "Other",
-   "hfId": "zai-org/GLM-4.5V",
-   "verified": "unchecked",
-   "arch": {
-    "params": 107710933120,
-    "layers": 46,
-    "hidden": 4096,
-    "heads": 96,
-    "intermediate": 10944,
-    "vocab": 151552,
-    "kvHeads": 8,
-    "headDim": 128,
-    "maxContext": 65536,
-    "moe": true
-   }
-  },
-  {
    "id": "openai/gpt-5",
    "slug": "openai-gpt-5",
    "provider": "openai",
@@ -7152,8 +7165,9 @@
    "created": "2025-08-05",
    "context": 131072,
    "maxOutput": 117964,
-   "input": 0.09,
-   "output": 0.36,
+   "input": 0.037,
+   "output": 0.17,
+   "cacheRead": 0.0185,
    "batchInput": 0.0296,
    "batchOutput": 0.136,
    "inputModalities": [
@@ -7319,44 +7333,6 @@
     "kvHeads": 4,
     "headDim": 128,
     "maxContext": 262144,
-    "moe": true,
-    "dtype": "bfloat16"
-   }
-  },
-  {
-   "id": "z-ai/glm-4.5",
-   "slug": "z-ai-glm-4-5",
-   "provider": "z-ai",
-   "providerName": "Z.ai",
-   "firstParty": false,
-   "name": "GLM 4.5",
-   "created": "2025-07-25",
-   "context": 131072,
-   "maxOutput": 98304,
-   "input": 0.6,
-   "output": 2.2,
-   "cacheRead": 0.11,
-   "inputModalities": [
-    "text"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": true,
-   "tokenizer": "Other",
-   "hfId": "zai-org/GLM-4.5",
-   "verified": "unchecked",
-   "arch": {
-    "params": 358337791296,
-    "layers": 92,
-    "hidden": 5120,
-    "heads": 96,
-    "intermediate": 12288,
-    "vocab": 151552,
-    "kvHeads": 8,
-    "headDim": 128,
-    "maxContext": 131072,
     "moe": true,
     "dtype": "bfloat16"
    }
@@ -8339,9 +8315,9 @@
    "name": "DeepSeek V3",
    "created": "2024-12-26",
    "context": 163840,
-   "maxOutput": 16384,
-   "input": 0.32,
-   "output": 0.89,
+   "maxOutput": 16000,
+   "input": 0.2574,
+   "output": 1.0287,
    "inputModalities": [
     "text"
    ],

@@ -1,5 +1,426 @@
 [
  {
+  "date": "2026-12-19",
+  "id": "google/gemini-helium",
+  "name": "Gemini Helium",
+  "type": "new",
+  "input": 1.5,
+  "output": 7.5
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "input",
+  "from": 0.034,
+  "to": 0.15
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "output",
+  "from": 0.5,
+  "to": 0.6
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.011,
+  "to": 0.003
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.6,
+  "to": 0.55
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 1.45,
+  "to": 1.4
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.01,
+  "to": 0.077
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen4-35b-a3b",
+  "name": "Qwen4 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.06,
+  "to": 0.02
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen4-35b-a3b",
+  "name": "Qwen4 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.36,
+  "to": 0.15
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen4-35b-a3b:tee",
+  "name": "Qwen4 35B A3B (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.036,
+  "to": 0.029
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen4-35b-a3b:tee",
+  "name": "Qwen4 35B A3B (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 0.22,
+  "to": 0.175
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen4-35b-a3b:tee",
+  "name": "Qwen4 35B A3B (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0018,
+  "to": 0.00145
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "input",
+  "from": 0.04,
+  "to": 0.06
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "output",
+  "from": 1.35,
+  "to": 1.96
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.018,
+  "to": 0.059
+ },
+ {
+  "date": "2026-12-19",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "input",
+  "from": 0.03,
+  "to": 0.02
+ },
+ {
+  "date": "2026-12-19",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "output",
+  "from": 0.15,
+  "to": 0.096
+ },
+ {
+  "date": "2026-12-19",
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "Nemotron 3.5 Lightning",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.006,
+  "to": 0.01
+ },
+ {
+  "date": "2026-12-19",
+  "id": "moonshotai/kimi-k3:tee",
+  "name": "Kimi K3 (TEE)",
+  "type": "new",
+  "input": 1.85,
+  "output": 9.5
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.12,
+  "to": 0.117
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.9,
+  "to": 0.878
+ },
+ {
+  "date": "2026-12-19",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.108,
+  "to": 0.105
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.888188,
+  "to": 0.881228
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "input",
+  "from": 1.4,
+  "to": 0.94
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "output",
+  "from": 4.4,
+  "to": 2.95
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.26,
+  "to": 0.17014
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.032878,
+  "to": 0.05625
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.120553,
+  "to": 0.16875
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.009225,
+  "to": 0.028125
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.04,
+  "to": 0.032
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 0.146,
+  "to": 0.117
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-26b-a4b-it:tee",
+  "name": "Gemma 4 26B A4B  (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0108,
+  "to": 0.00864
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.12,
+  "to": 0.096
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 0.37,
+  "to": 0.296
+ },
+ {
+  "date": "2026-12-19",
+  "id": "google/gemma-4-31b-it:tee",
+  "name": "Gemma 4 31B (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0708,
+  "to": 0.05664
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5",
+  "name": "GLM 5",
+  "type": "price",
+  "field": "input",
+  "from": 1,
+  "to": 0.6
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5",
+  "name": "GLM 5",
+  "type": "price",
+  "field": "output",
+  "from": 3.2,
+  "to": 1.92
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5",
+  "name": "GLM 5",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.2,
+  "to": 0.12
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-4.7",
+  "name": "GLM 4.7",
+  "type": "price",
+  "field": "input",
+  "from": 0.6,
+  "to": 0.4
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-4.7",
+  "name": "GLM 4.7",
+  "type": "price",
+  "field": "output",
+  "from": 2.2,
+  "to": 1.75
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-4.7",
+  "name": "GLM 4.7",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.11,
+  "to": 0.08
+ },
+ {
+  "date": "2026-12-19",
+  "id": "openai/gpt-oss-120b",
+  "name": "gpt-oss-120b",
+  "type": "price",
+  "field": "input",
+  "from": 0.09,
+  "to": 0.037
+ },
+ {
+  "date": "2026-12-19",
+  "id": "openai/gpt-oss-120b",
+  "name": "gpt-oss-120b",
+  "type": "price",
+  "field": "output",
+  "from": 0.36,
+  "to": 0.17
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-chat",
+  "name": "DeepSeek V3",
+  "type": "price",
+  "field": "input",
+  "from": 0.32,
+  "to": 0.2574
+ },
+ {
+  "date": "2026-12-19",
+  "id": "deepseek/deepseek-chat",
+  "name": "DeepSeek V3",
+  "type": "price",
+  "field": "output",
+  "from": 0.89,
+  "to": 1.0287
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-5-turbo",
+  "name": "GLM 5 Turbo",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-4.5v",
+  "name": "GLM 4.5V",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-19",
+  "id": "z-ai/glm-4.5",
+  "name": "GLM 4.5",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-18",
   "id": "mistralai/mistral-5-flash",
   "name": "Mistral 5 Flash",

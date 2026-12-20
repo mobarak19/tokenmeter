@@ -1,5 +1,140 @@
 [
  {
+  "date": "2026-12-20",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "input",
+  "from": 0.15,
+  "to": 0.034
+ },
+ {
+  "date": "2026-12-20",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.003,
+  "to": 0.0165
+ },
+ {
+  "date": "2026-12-20",
+  "id": "amazon/ergo-1.0",
+  "name": "Amazon Ergo",
+  "type": "price",
+  "field": "input",
+  "from": 0.78,
+  "to": 1
+ },
+ {
+  "date": "2026-12-20",
+  "id": "amazon/ergo-1.0",
+  "name": "Amazon Ergo",
+  "type": "price",
+  "field": "output",
+  "from": 2.34,
+  "to": 3
+ },
+ {
+  "date": "2026-12-20",
+  "id": "amazon/ergo-1.0",
+  "name": "Amazon Ergo",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.02574,
+  "to": 0.03
+ },
+ {
+  "date": "2026-12-20",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "input",
+  "from": 0.1,
+  "to": 0.098
+ },
+ {
+  "date": "2026-12-20",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "output",
+  "from": 0.4,
+  "to": 0.294
+ },
+ {
+  "date": "2026-12-20",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.002,
+  "to": 0.00294
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.117,
+  "to": 0.12
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.878,
+  "to": 0.9
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.105,
+  "to": 0.108
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.5-35b-a3b",
+  "name": "Qwen3.5-35B-A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.065,
+  "to": 0.15
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.5-35b-a3b",
+  "name": "Qwen3.5-35B-A3B",
+  "type": "price",
+  "field": "output",
+  "from": 0.75,
+  "to": 1
+ },
+ {
+  "date": "2026-12-20",
+  "id": "qwen/qwen3.5-35b-a3b",
+  "name": "Qwen3.5-35B-A3B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.0325,
+  "to": 0.05
+ },
+ {
+  "date": "2026-12-20",
+  "id": "google/gemma-3-27b-it",
+  "name": "Gemma 3 27B",
+  "type": "price",
+  "field": "output",
+  "from": 0.16,
+  "to": 0.45
+ },
+ {
   "date": "2026-12-19",
   "id": "google/gemini-helium",
   "name": "Gemini Helium",

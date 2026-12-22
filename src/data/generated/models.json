@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T15:10:30.652Z",
- "checked": "2026-12-21T15:10:30.652Z",
+ "updated": "2026-12-22T13:56:56.558Z",
+ "checked": "2026-12-22T13:56:56.558Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -349,6 +349,103 @@
  ],
  "models": [
   {
+   "id": "anthropic/claude-opus-5.6",
+   "slug": "anthropic-claude-opus-5-6",
+   "provider": "anthropic",
+   "providerName": "Anthropic",
+   "firstParty": true,
+   "name": "Claude Opus 5.6",
+   "created": "2026-12-21",
+   "context": 1000000,
+   "maxOutput": 128000,
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2,
+   "cacheWrite": 5,
+   "cacheWrite1h": 8,
+   "webSearch": 0.01,
+   "inputModalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Claude",
+   "verified": "match",
+   "listInput": 4,
+   "listOutput": 20
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "slug": "anthropic-claude-sonnet-5-6",
+   "provider": "anthropic",
+   "providerName": "Anthropic",
+   "firstParty": true,
+   "name": "Claude Sonnet 5.6",
+   "created": "2026-12-21",
+   "context": 1000000,
+   "maxOutput": 128000,
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "cacheWrite": 2.5,
+   "cacheWrite1h": 4,
+   "webSearch": 0.01,
+   "inputModalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "Claude",
+   "verified": "match",
+   "listInput": 2,
+   "listOutput": 10
+  },
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "slug": "openai-gpt-6-2-cyber",
+   "provider": "openai",
+   "providerName": "OpenAI",
+   "firstParty": true,
+   "name": "GPT-6.2 Cyber",
+   "created": "2026-12-21",
+   "context": 1050000,
+   "maxOutput": 128000,
+   "input": 40,
+   "output": 200,
+   "cacheRead": 2,
+   "cacheWrite": 50,
+   "tiers": [
+    {
+     "minPromptTokens": 272000,
+     "input": 80,
+     "output": 300,
+     "cacheRead": 4
+    }
+   ],
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": false,
+   "reasoning": true,
+   "tokenizer": "GPT",
+   "verified": "match",
+   "listInput": 40,
+   "listOutput": 200
+  },
+  {
    "id": "google/gemini-helium",
    "slug": "google-gemini-helium",
    "provider": "google",
@@ -449,10 +546,10 @@
    "context": 1048576,
    "maxOutput": 943718,
    "input": 0.034,
-   "output": 0.6,
-   "cacheRead": 0.0165,
+   "output": 0.46,
+   "cacheRead": 0.009,
    "batchInput": 0.045,
-   "batchOutput": 0.196,
+   "batchOutput": 0.194,
    "inputModalities": [
     "text",
     "image"
@@ -673,7 +770,7 @@
    "name": "MiniMax M4",
    "created": "2026-12-03",
    "context": 1048576,
-   "maxOutput": 524288,
+   "maxOutput": 943718,
    "input": 0.8,
    "output": 3.1,
    "cacheRead": 0.05,
@@ -730,8 +827,8 @@
    "input": 1,
    "output": 3,
    "cacheRead": 0.03,
-   "batchInput": 0.5,
-   "batchOutput": 1.5,
+   "batchInput": 0.439,
+   "batchOutput": 1.327,
    "webSearch": 0.012,
    "inputModalities": [
     "text"
@@ -1522,9 +1619,9 @@
    "created": "2026-10-19",
    "context": 1048576,
    "maxOutput": 524288,
-   "input": 0.075,
-   "output": 0.3,
-   "cacheRead": 0.0075,
+   "input": 0.15,
+   "output": 0.6,
+   "cacheRead": 0.015,
    "inputModalities": [
     "text",
     "image",
@@ -2522,9 +2619,9 @@
    "created": "2026-08-26",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.042,
-   "output": 0.184,
-   "cacheRead": 0.041,
+   "input": 0.11,
+   "output": 0.6,
+   "cacheRead": 0.02,
    "batchInput": 0.023,
    "batchOutput": 0.068,
    "inputModalities": [
@@ -7244,9 +7341,8 @@
    "created": "2025-08-05",
    "context": 131072,
    "maxOutput": 117964,
-   "input": 0.037,
-   "output": 0.17,
-   "cacheRead": 0.0185,
+   "input": 0.09,
+   "output": 0.36,
    "batchInput": 0.0296,
    "batchOutput": 0.136,
    "inputModalities": [
@@ -8089,9 +8185,10 @@
    "name": "Gemma 3 4B",
    "created": "2025-03-13",
    "context": 131072,
-   "maxOutput": 16384,
-   "input": 0.05,
-   "output": 0.1,
+   "maxOutput": 117964,
+   "input": 0.04,
+   "output": 0.05,
+   "cacheRead": 0.02,
    "inputModalities": [
     "text",
     "image"

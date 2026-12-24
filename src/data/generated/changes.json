@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "input",
+  "from": 0.15,
+  "to": 0.02
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "output",
+  "from": 0.6,
+  "to": 0.1
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.003,
+  "to": 0.018
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.55,
+  "to": 0.21
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 1.4,
+  "to": 1.1
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+  "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.077,
+  "to": 0.0021
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.00294,
+  "to": 0.0029
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+  "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+  "type": "price",
+  "field": "input",
+  "from": 0.3,
+  "to": 0.21
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+  "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+  "type": "price",
+  "field": "output",
+  "from": 1.2,
+  "to": 1.1
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+  "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.006,
+  "to": 0.0021
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4-flash-vision-exp",
+  "name": "DeepSeek V4 Flash Vision Exp",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.00686,
+  "to": 0.0069
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "input",
+  "from": 0.888188,
+  "to": 0.89
+ },
+ {
+  "date": "2026-12-24",
+  "id": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro 0423",
+  "type": "price",
+  "field": "output",
+  "from": 1.5082,
+  "to": 1.5016
+ },
+ {
+  "date": "2026-12-24",
+  "id": "qwen/qwen3.5-35b-a3b",
+  "name": "Qwen3.5-35B-A3B",
+  "type": "price",
+  "field": "input",
+  "from": 0.15,
+  "to": 0.14
+ },
+ {
+  "date": "2026-12-24",
+  "id": "meta-llama/llama-3.1-8b-instruct",
+  "name": "Llama 3.1 8B Instruct",
+  "type": "price",
+  "field": "input",
+  "from": 0.05,
+  "to": 0.02
+ },
+ {
+  "date": "2026-12-24",
+  "id": "meta-llama/llama-3.1-8b-instruct",
+  "name": "Llama 3.1 8B Instruct",
+  "type": "price",
+  "field": "output",
+  "from": 0.08,
+  "to": 0.04
+ },
+ {
   "date": "2026-12-23",
   "id": "deepseek/deepseek-v4.1-flash-1214",
   "name": "DeepSeek V4.1 Flash 1214",

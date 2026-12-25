@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T13:48:25.121Z",
- "checked": "2026-12-24T13:48:25.121Z",
+ "updated": "2026-12-25T13:41:55.612Z",
+ "checked": "2026-12-25T13:41:55.612Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -13,10 +13,10 @@
   "google/gemini-3.8-flash: OpenRouter 0.825/4.125 vs LiteLLM 0.75/3.75 per 1M",
   "deepseek/deepseek-v4-flash-vision-exp: OpenRouter 0.2156/0.6468 vs LiteLLM 0.3/1.2 per 1M",
   "openai/gpt-5.6-sol: OpenRouter 5.5/33 vs LiteLLM 5/30 per 1M",
-  "deepseek/deepseek-v4-pro: OpenRouter 0.89/1.5016 vs LiteLLM 1.32/3.96 per 1M",
+  "deepseek/deepseek-v4-pro: OpenRouter 0.89/1.5069 vs LiteLLM 1.32/3.96 per 1M",
   "deepseek/deepseek-v4-flash: OpenRouter 0.09/0.18 vs LiteLLM 0.3/1.2 per 1M",
   "google/gemma-4-26b-a4b-it: OpenRouter 0.075/0.225 vs LiteLLM 0/0 per 1M",
-  "google/gemma-4-31b-it: OpenRouter 0.2/0.4 vs LiteLLM 0/0 per 1M",
+  "google/gemma-4-31b-it: OpenRouter 0.069/0.115 vs LiteLLM 0/0 per 1M",
   "deepseek/deepseek-v3.2: OpenRouter 0.26/0.38 vs LiteLLM 0.28/0.4 per 1M",
   "google/gemma-3-27b-it: OpenRouter 0.08/0.16 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
@@ -549,12 +549,12 @@
    "name": "DeepSeek V4.1 Flash 1214",
    "created": "2026-12-14",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.02,
-   "output": 0.1,
-   "cacheRead": 0.018,
-   "batchInput": 0.028,
-   "batchOutput": 0.108,
+   "maxOutput": 262144,
+   "input": 0.013,
+   "output": 0.21,
+   "cacheRead": 0.006,
+   "batchInput": 0.027,
+   "batchOutput": 0.159,
    "inputModalities": [
     "text",
     "image"
@@ -777,7 +777,7 @@
    "name": "MiniMax M4",
    "created": "2026-12-03",
    "context": 1048576,
-   "maxOutput": 943718,
+   "maxOutput": 524288,
    "input": 0.8,
    "output": 3.1,
    "cacheRead": 0.05,
@@ -2749,9 +2749,9 @@
    "created": "2026-08-18",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.0774,
-   "output": 1.554,
-   "cacheRead": 0.0765,
+   "input": 0.45,
+   "output": 2,
+   "cacheRead": 0,
    "batchInput": 0.28,
    "batchOutput": 1.249,
    "inputModalities": [
@@ -2942,9 +2942,9 @@
    "created": "2026-08-12",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.66,
-   "output": 1.98,
-   "cacheRead": 0.022,
+   "input": 1.32,
+   "output": 3.96,
+   "cacheRead": 0.044,
    "inputModalities": [
     "text"
    ],
@@ -3132,7 +3132,7 @@
    "name": "Qwen3.7 Flash",
    "created": "2026-07-27",
    "context": 1000000,
-   "maxOutput": 65536,
+   "maxOutput": 131072,
    "input": 0.03,
    "output": 0.13,
    "cacheRead": 0.006,
@@ -3319,9 +3319,9 @@
    "created": "2026-07-16",
    "context": 1048576,
    "maxOutput": 65535,
-   "input": 1.85,
-   "output": 9.5,
-   "cacheRead": 0.140045,
+   "input": 2.3,
+   "output": 12,
+   "cacheRead": 0.17411,
    "inputModalities": [
     "text",
     "image",
@@ -4203,12 +4203,14 @@
    "maxOutput": 65536,
    "input": 0.3,
    "output": 1.8,
+   "cacheRead": 0.03,
    "cacheWrite": 0.375,
    "tiers": [
     {
      "minPromptTokens": 256000,
      "input": 0.375,
-     "output": 2.25
+     "output": 2.25,
+     "cacheRead": 0.0375
     }
    ],
    "inputModalities": [
@@ -4353,12 +4355,14 @@
    "maxOutput": 65536,
    "input": 0.1875,
    "output": 1.125,
+   "cacheRead": 0.01875,
    "cacheWrite": 0.234375,
    "tiers": [
     {
      "minPromptTokens": 256000,
      "input": 0.75,
-     "output": 3
+     "output": 3,
+     "cacheRead": 0.075
     }
    ],
    "inputModalities": [
@@ -4425,7 +4429,7 @@
    "context": 1048576,
    "maxOutput": 393216,
    "input": 0.89,
-   "output": 1.5016,
+   "output": 1.5069,
    "cacheRead": 0.2,
    "inputModalities": [
     "text"
@@ -4796,8 +4800,9 @@
    "created": "2026-04-02",
    "context": 262144,
    "maxOutput": 16384,
-   "input": 0.2,
-   "output": 0.4,
+   "input": 0.069,
+   "output": 0.115,
+   "cacheRead": 0.034,
    "inputModalities": [
     "image",
     "text",
@@ -4877,12 +4882,14 @@
    "maxOutput": 65536,
    "input": 0.325,
    "output": 1.95,
+   "cacheRead": 0.0325,
    "cacheWrite": 0.40625,
    "tiers": [
     {
      "minPromptTokens": 256000,
      "input": 1.3,
-     "output": 3.9
+     "output": 3.9,
+     "cacheRead": 0.13
     }
    ],
    "inputModalities": [

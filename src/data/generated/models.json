@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T12:57:56.826Z",
- "checked": "2026-12-26T12:57:56.826Z",
+ "updated": "2026-12-27T13:11:04.681Z",
+ "checked": "2026-12-27T13:11:04.681Z",
  "trackingSince": "2026-10-06",
  "sources": {
   "pricing": "OpenRouter models API",
@@ -18,7 +18,7 @@
   "google/gemma-4-26b-a4b-it: OpenRouter 0.05625/0.16875 vs LiteLLM 0/0 per 1M",
   "google/gemma-4-31b-it: OpenRouter 0.069/0.116 vs LiteLLM 0/0 per 1M",
   "deepseek/deepseek-v3.2: OpenRouter 0.26/0.38 vs LiteLLM 0.28/0.4 per 1M",
-  "google/gemma-3-27b-it: OpenRouter 0.08/0.16 vs LiteLLM 0/0 per 1M",
+  "google/gemma-3-27b-it: OpenRouter 0.08/0.45 vs LiteLLM 0/0 per 1M",
   "perplexity/sonar: OpenRouter 1/1 vs LiteLLM 0.25/2.5 per 1M",
   "deepseek/deepseek-chat: OpenRouter 0.2574/1.0287 vs LiteLLM 0.28/0.42 per 1M",
   "embedding embed-multilingual-light-v3.0: implausible 100/1M, skipped"
@@ -579,8 +579,8 @@
    "input": 0.02,
    "output": 0.1,
    "cacheRead": 0.018,
-   "batchInput": 0.026,
-   "batchOutput": 0.151,
+   "batchInput": 0.02,
+   "batchOutput": 0.115,
    "inputModalities": [
     "text",
     "image"
@@ -898,9 +898,9 @@
    "created": "2026-12-01",
    "context": 1048576,
    "maxOutput": 131072,
-   "input": 0.85,
-   "output": 2.65,
-   "cacheRead": 0.028475,
+   "input": 1.6,
+   "output": 5.05,
+   "cacheRead": 0.0544,
    "inputModalities": [
     "text"
    ],
@@ -1611,10 +1611,10 @@
    "name": "Kimi K3.1 Pro (TEE)",
    "created": "2026-10-23",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.4,
+   "maxOutput": 65535,
+   "input": 2.7,
+   "output": 13.5,
+   "cacheRead": 0.27,
    "inputModalities": [
     "text",
     "image",
@@ -1692,9 +1692,9 @@
    "created": "2026-10-17",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.045,
-   "output": 0.25,
-   "cacheRead": 0.0025,
+   "input": 0.04,
+   "output": 0.3,
+   "cacheRead": 0.0111,
    "batchInput": 0.035,
    "batchOutput": 0.149,
    "inputModalities": [
@@ -1731,10 +1731,10 @@
    "name": "DeepSeek V4.1 Flash 1017 (TEE)",
    "created": "2026-10-17",
    "context": 1048576,
-   "maxOutput": 65536,
-   "input": 0.21,
-   "output": 1.1,
-   "cacheRead": 0.0021,
+   "maxOutput": 943718,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.006,
    "inputModalities": [
     "text",
     "image"
@@ -2853,9 +2853,9 @@
    "created": "2026-08-14",
    "context": 1024000,
    "maxOutput": 235929,
-   "input": 0.06,
-   "output": 1.96,
-   "cacheRead": 0.059,
+   "input": 0.04,
+   "output": 2.3,
+   "cacheRead": 0.02,
    "batchInput": 0.16,
    "batchOutput": 2,
    "inputModalities": [
@@ -3308,46 +3308,6 @@
    "cacheRead": 0.182,
    "batchInput": 2.28,
    "batchOutput": 11.4,
-   "inputModalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "outputModalities": [
-    "text"
-   ],
-   "tools": true,
-   "reasoning": true,
-   "tokenizer": "Other",
-   "hfId": "moonshotai/Kimi-K3",
-   "verified": "unchecked",
-   "arch": {
-    "params": 2779931837184,
-    "layers": 93,
-    "hidden": 7168,
-    "heads": 96,
-    "intermediate": 33792,
-    "vocab": 163840,
-    "kvHeads": 96,
-    "headDim": 75,
-    "maxContext": 1048576,
-    "moe": true,
-    "mlaDim": 576
-   }
-  },
-  {
-   "id": "moonshotai/kimi-k3:tee",
-   "slug": "moonshotai-kimi-k3-tee",
-   "provider": "moonshotai",
-   "providerName": "Moonshot AI",
-   "firstParty": false,
-   "name": "Kimi K3 (TEE)",
-   "created": "2026-07-16",
-   "context": 1048576,
-   "maxOutput": 65535,
-   "input": 2.3,
-   "output": 12,
-   "cacheRead": 0.17411,
    "inputModalities": [
     "text",
     "image",
@@ -4669,10 +4629,10 @@
    "name": "GLM 5.1",
    "created": "2026-04-07",
    "context": 204800,
-   "maxOutput": 128000,
-   "input": 0.966,
-   "output": 3.036,
-   "cacheRead": 0.1794,
+   "maxOutput": 65535,
+   "input": 1.95,
+   "output": 6.2,
+   "cacheRead": 0.312,
    "inputModalities": [
     "text"
    ],
@@ -4708,9 +4668,9 @@
    "created": "2026-04-07",
    "context": 202752,
    "maxOutput": 65535,
-   "input": 1.25,
-   "output": 4,
-   "cacheRead": 0.2,
+   "input": 1.95,
+   "output": 6.2,
+   "cacheRead": 0.312,
    "inputModalities": [
     "text"
    ],
@@ -4866,10 +4826,10 @@
    "name": "Gemma 4 31B (TEE)",
    "created": "2026-04-02",
    "context": 262144,
-   "maxOutput": 235929,
-   "input": 0.096,
-   "output": 0.296,
-   "cacheRead": 0.05664,
+   "maxOutput": 65536,
+   "input": 0.095,
+   "output": 0.29,
+   "cacheRead": 0.05605,
    "inputModalities": [
     "image",
     "text",
@@ -5927,6 +5887,44 @@
    }
   },
   {
+   "id": "qwen/qwen3-coder-next:tee",
+   "slug": "qwen-qwen3-coder-next-tee",
+   "provider": "qwen",
+   "providerName": "Qwen",
+   "firstParty": false,
+   "name": "Qwen3 Coder Next (TEE)",
+   "created": "2026-02-04",
+   "context": 262144,
+   "maxOutput": 65536,
+   "input": 0.11,
+   "output": 0.8,
+   "cacheRead": 0.0495,
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": false,
+   "tokenizer": "Qwen",
+   "hfId": "Qwen/Qwen3-Coder-Next",
+   "verified": "unchecked",
+   "arch": {
+    "params": 79674391296,
+    "layers": 48,
+    "hidden": 2048,
+    "heads": 16,
+    "intermediate": 5120,
+    "vocab": 151936,
+    "kvHeads": 2,
+    "headDim": 256,
+    "maxContext": 262144,
+    "moe": true,
+    "dtype": "bfloat16"
+   }
+  },
+  {
    "id": "moonshotai/kimi-k2.5",
    "slug": "moonshotai-kimi-k2-5",
    "provider": "moonshotai",
@@ -6499,6 +6497,45 @@
    }
   },
   {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "slug": "deepseek-deepseek-v3-2-tee",
+   "provider": "deepseek",
+   "providerName": "DeepSeek",
+   "firstParty": true,
+   "name": "DeepSeek V3.2 (TEE)",
+   "created": "2025-12-01",
+   "context": 163840,
+   "maxOutput": 65536,
+   "input": 1.42,
+   "output": 4.7,
+   "cacheRead": 0.2982,
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "DeepSeek",
+   "hfId": "deepseek-ai/DeepSeek-V3.2",
+   "verified": "unchecked",
+   "arch": {
+    "params": 685355329792,
+    "layers": 61,
+    "hidden": 7168,
+    "heads": 128,
+    "intermediate": 18432,
+    "vocab": 129280,
+    "kvHeads": 128,
+    "headDim": 56,
+    "maxContext": 163840,
+    "moe": true,
+    "dtype": "bfloat16",
+    "mlaDim": 576
+   }
+  },
+  {
    "id": "mistralai/mistral-large-2512",
    "slug": "mistralai-mistral-large-2512",
    "provider": "mistralai",
@@ -6510,7 +6547,6 @@
    "maxOutput": 209715,
    "input": 0.5,
    "output": 1.5,
-   "cacheRead": 0.05,
    "batchInput": 0.25,
    "batchOutput": 0.75,
    "inputModalities": [
@@ -6894,6 +6930,44 @@
    "maxOutput": 16384,
    "input": 0.15,
    "output": 0.6,
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": false,
+   "tokenizer": "Qwen3",
+   "hfId": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "verified": "unchecked",
+   "arch": {
+    "params": 31070754032,
+    "layers": 48,
+    "hidden": 2048,
+    "heads": 32,
+    "intermediate": 6144,
+    "vocab": 151936,
+    "kvHeads": 4,
+    "headDim": 128,
+    "maxContext": 262144,
+    "moe": true
+   }
+  },
+  {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "slug": "qwen-qwen3-vl-30b-a3b-instruct-tee",
+   "provider": "qwen",
+   "providerName": "Qwen",
+   "firstParty": false,
+   "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+   "created": "2025-10-06",
+   "context": 262144,
+   "maxOutput": 16384,
+   "input": 0.17,
+   "output": 0.65,
+   "cacheRead": 0.085,
    "inputModalities": [
     "text",
     "image"
@@ -7371,6 +7445,43 @@
    }
   },
   {
+   "id": "openai/gpt-oss-120b:tee",
+   "slug": "openai-gpt-oss-120b-tee",
+   "provider": "openai",
+   "providerName": "OpenAI",
+   "firstParty": true,
+   "name": "gpt-oss-120b (TEE)",
+   "created": "2025-08-05",
+   "context": 131072,
+   "maxOutput": 65536,
+   "input": 0.12,
+   "output": 0.5,
+   "cacheRead": 0.042,
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": true,
+   "tokenizer": "GPT",
+   "hfId": "openai/gpt-oss-120b",
+   "verified": "unchecked",
+   "arch": {
+    "params": 116829156672,
+    "layers": 36,
+    "hidden": 2880,
+    "heads": 64,
+    "intermediate": 2880,
+    "vocab": 201088,
+    "kvHeads": 8,
+    "headDim": 64,
+    "maxContext": 131072,
+    "moe": true
+   }
+  },
+  {
    "id": "openai/gpt-oss-20b",
    "slug": "openai-gpt-oss-20b",
    "provider": "openai",
@@ -7487,6 +7598,44 @@
    "maxOutput": 235929,
    "input": 0.09,
    "output": 0.3,
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": false,
+   "tokenizer": "Qwen3",
+   "hfId": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "verified": "unchecked",
+   "arch": {
+    "params": 30532122624,
+    "layers": 48,
+    "hidden": 2048,
+    "heads": 32,
+    "intermediate": 6144,
+    "vocab": 151936,
+    "kvHeads": 4,
+    "headDim": 128,
+    "maxContext": 262144,
+    "moe": true,
+    "dtype": "bfloat16"
+   }
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "slug": "qwen-qwen3-30b-a3b-instruct-2507-tee",
+   "provider": "qwen",
+   "providerName": "Qwen",
+   "firstParty": false,
+   "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+   "created": "2025-07-29",
+   "context": 262144,
+   "maxOutput": 65536,
+   "input": 0.1,
+   "output": 0.32,
+   "cacheRead": 0.05,
    "inputModalities": [
     "text"
    ],
@@ -8210,9 +8359,10 @@
    "name": "Gemma 3 27B",
    "created": "2025-03-12",
    "context": 131072,
-   "maxOutput": 16384,
+   "maxOutput": 117964,
    "input": 0.08,
-   "output": 0.16,
+   "output": 0.45,
+   "cacheRead": 0.04,
    "inputModalities": [
     "text",
     "image"
@@ -8910,6 +9060,44 @@
    "maxOutput": 16384,
    "input": 0.029,
    "output": 0.03,
+   "inputModalities": [
+    "text"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "tools": true,
+   "reasoning": false,
+   "tokenizer": "Mistral",
+   "hfId": "mistralai/Mistral-Nemo-Instruct-2407",
+   "verified": "unchecked",
+   "arch": {
+    "params": 12247782400,
+    "layers": 40,
+    "hidden": 5120,
+    "heads": 32,
+    "intermediate": 14336,
+    "vocab": 131072,
+    "kvHeads": 8,
+    "headDim": 128,
+    "maxContext": 131072,
+    "moe": false,
+    "dtype": "bfloat16"
+   }
+  },
+  {
+   "id": "mistralai/mistral-nemo:tee",
+   "slug": "mistralai-mistral-nemo-tee",
+   "provider": "mistralai",
+   "providerName": "Mistral",
+   "firstParty": true,
+   "name": "Mistral Nemo (TEE)",
+   "created": "2024-07-19",
+   "context": 131072,
+   "maxOutput": 65536,
+   "input": 0.03,
+   "output": 0.03,
+   "cacheRead": 0.015,
    "inputModalities": [
     "text"
    ],

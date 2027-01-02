@@ -1,5 +1,176 @@
 [
  {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "type": "price",
+  "field": "input",
+  "from": 0.084,
+  "to": 0.168
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "type": "price",
+  "field": "output",
+  "from": 0.24,
+  "to": 0.48
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.01,
+  "to": 0.02
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "type": "price",
+  "field": "input",
+  "from": 0.042,
+  "to": 0.084
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "type": "price",
+  "field": "output",
+  "from": 0.12,
+  "to": 0.24
+ },
+ {
+  "date": "2027-01-02",
+  "id": "mistralai/mistral-5-nano",
+  "name": "Mistral 5 Nano",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.005,
+  "to": 0.01
+ },
+ {
+  "date": "2027-01-02",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "input",
+  "from": 1.95,
+  "to": 1.19
+ },
+ {
+  "date": "2027-01-02",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "output",
+  "from": 6.2,
+  "to": 3.74
+ },
+ {
+  "date": "2027-01-02",
+  "id": "z-ai/glm-5.1",
+  "name": "GLM 5.1",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.312,
+  "to": 0.6
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "input",
+  "from": 0.0455,
+  "to": 0.032878
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "output",
+  "from": 0.221,
+  "to": 0.120553
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.02275,
+  "to": 0.009225
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-31b-it",
+  "name": "Gemma 4 31B",
+  "type": "price",
+  "field": "input",
+  "from": 0.079,
+  "to": 0.083
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-31b-it",
+  "name": "Gemma 4 31B",
+  "type": "price",
+  "field": "output",
+  "from": 0.132,
+  "to": 0.14
+ },
+ {
+  "date": "2027-01-02",
+  "id": "google/gemma-4-31b-it",
+  "name": "Gemma 4 31B",
+  "type": "price",
+  "field": "cacheRead",
+  "from": 0.039,
+  "to": 0.042
+ },
+ {
+  "date": "2027-01-02",
+  "id": "qwen/qwen3-coder-30b-a3b-instruct",
+  "name": "Qwen3 Coder 30B A3B Instruct",
+  "type": "price",
+  "field": "input",
+  "from": 0.07,
+  "to": 0.15
+ },
+ {
+  "date": "2027-01-02",
+  "id": "qwen/qwen3-coder-30b-a3b-instruct",
+  "name": "Qwen3 Coder 30B A3B Instruct",
+  "type": "price",
+  "field": "output",
+  "from": 0.28,
+  "to": 0.6
+ },
+ {
+  "date": "2027-01-02",
+  "id": "meta-llama/llama-3.1-8b-instruct",
+  "name": "Llama 3.1 8B Instruct",
+  "type": "price",
+  "field": "input",
+  "from": 0.02,
+  "to": 0.05
+ },
+ {
+  "date": "2027-01-02",
+  "id": "meta-llama/llama-3.1-8b-instruct",
+  "name": "Llama 3.1 8B Instruct",
+  "type": "price",
+  "field": "output",
+  "from": 0.04,
+  "to": 0.08
+ },
+ {
   "date": "2027-01-01",
   "id": "z-ai/glm-5.4:tee",
   "name": "GLM 5.4 (TEE)",
